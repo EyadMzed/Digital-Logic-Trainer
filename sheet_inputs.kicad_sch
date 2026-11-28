@@ -1772,12 +1772,12 @@
 		(uuid "6b747b79-268d-482a-980a-0ff89f311318")
 	)
 	(label "SW_COM_9"
-		(at 156.21 50.8 0)
+		(at 156.21 50.8 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "6d53d72f-c791-4254-b2f8-ba0ecce8ed1a")
 	)
@@ -2102,12 +2102,12 @@
 		(uuid "bf2ea273-02c3-48a9-b9aa-ed4b6b2cd58a")
 	)
 	(label "IN_9"
-		(at 163.83 43.18 180)
+		(at 163.83 43.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "c1d919e1-b9a2-4976-8082-4c6627260a73")
 	)
@@ -2202,12 +2202,12 @@
 		(uuid "cb4f233f-7607-4e31-b75e-74b3e00d0c6d")
 	)
 	(label "IN_LED_A_9"
-		(at 163.83 50.8 180)
+		(at 163.83 50.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "cc46b2f0-2ff4-4cbe-89ff-ab51d76f4f02")
 	)
@@ -2412,12 +2412,12 @@
 		(uuid "f9d6afa2-2234-4fa7-a24d-86f6b1a22696")
 	)
 	(label "SW_COM_10"
-		(at 156.21 63.5 0)
+		(at 156.21 63.5 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "fa8f81fb-a8ea-4fb2-88e6-8e579ddc331c")
 	)
