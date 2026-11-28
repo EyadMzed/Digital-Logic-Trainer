@@ -1442,12 +1442,12 @@
 		(uuid "1d9c5802-885a-42a0-b603-891040a91cd2")
 	)
 	(label "SW_COM_0"
-		(at 59.69 22.86 0)
+		(at 59.69 22.86 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "2c329528-ffc9-4772-b947-614800e284dd")
 	)
@@ -1752,12 +1752,12 @@
 		(uuid "686edc50-9c91-40d7-befd-874bc72da873")
 	)
 	(label "IN_0"
-		(at 67.31 22.86 180)
+		(at 67.31 22.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "68bb67e2-3470-4b0c-b710-291c4cbcdfc2")
 	)
@@ -2162,12 +2162,12 @@
 		(uuid "c6ba87ad-e7b1-46dd-aa98-5539fa6261af")
 	)
 	(label "IN_LED_A_0"
-		(at 67.31 30.48 180)
+		(at 67.31 30.48 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "c83c84e1-21d9-4cf8-a4ac-ab63b3127a93")
 	)
@@ -2332,12 +2332,12 @@
 		(uuid "dd035132-2dfd-43f0-ac2e-24d67b7f867e")
 	)
 	(label "SW_COM_0"
-		(at 59.69 30.48 0)
+		(at 59.69 30.48 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "dfd30b84-473f-412b-9236-4c002f0b877e")
 	)
@@ -3789,7 +3789,7 @@
 			)
 		)
 		(property "Value" "330R"
-			(at 63.5 26.67 0)
+			(at 63.5 26.67 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
