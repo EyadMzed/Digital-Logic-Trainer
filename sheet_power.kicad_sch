@@ -2926,12 +2926,12 @@
 		(uuid "70f27cfa-02bc-4830-add3-d5db4845c413")
 	)
 	(label "V9_RAW"
-		(at 71.12 50.8 180)
+		(at 71.12 50.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "74d5caf5-aea0-4448-912b-00d31aee6daa")
 	)
@@ -2956,12 +2956,12 @@
 		(uuid "7ed29380-5e97-473b-a629-515a03bf44f1")
 	)
 	(label "9V_AC2"
-		(at 63.5 58.42 90)
+		(at 63.5 58.42 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "811eadd3-4f74-48a9-99b4-259c84cedf22")
 	)
@@ -3016,12 +3016,12 @@
 		(uuid "9c03070f-7f06-4a0f-97e9-aa4797b8b41b")
 	)
 	(label "9V_AC1"
-		(at 63.5 43.18 270)
+		(at 63.5 43.18 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "9e4c6b96-7434-4a5f-9b69-8aa37216bcb8")
 	)
@@ -4070,12 +4070,12 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 55.88 50.8 0)
+		(at 55.88 50.8 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "f6bd3150-2e04-4a98-9d6d-4f0c9c48c5c8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -4087,6 +4087,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 	)
