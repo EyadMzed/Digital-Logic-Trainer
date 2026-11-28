@@ -2866,12 +2866,12 @@
 		(uuid "1c5dc060-2f75-44a0-a94a-55f737b302ac")
 	)
 	(label "V_NEG_RAW"
-		(at 91.44 25.4 90)
+		(at 91.44 25.4 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "366158f2-3017-4059-80c8-ffaa9b05f6c9")
 	)
