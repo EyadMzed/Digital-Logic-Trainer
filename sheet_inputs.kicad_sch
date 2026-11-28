@@ -2182,12 +2182,12 @@
 		(uuid "c863a037-81cf-4324-a471-9d4e0d562ddf")
 	)
 	(label "SW_COM_15"
-		(at 127 167.64 0)
+		(at 127 167.64 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "c9bacbca-7824-4a30-874b-6bf422e98241")
 	)
@@ -2585,12 +2585,12 @@
 	)
 	(global_label "VCC_5V"
 		(shape bidirectional)
-		(at 137.16 165.1 180)
+		(at 137.16 165.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "19a00820-5760-4c4e-9571-a0c0d31e560a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -2602,6 +2602,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 	)
@@ -3501,12 +3502,12 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 137.16 170.18 180)
+		(at 137.16 170.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "f8daa722-76a9-40c2-ac97-3fe73335dbf5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -3518,6 +3519,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 	)
