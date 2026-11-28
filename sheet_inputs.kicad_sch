@@ -1332,12 +1332,12 @@
 		(uuid "fc2b4c8d-d383-49b9-a875-1ca431c5cda2")
 	)
 	(label "IN_LED_A_8"
-		(at 163.83 30.48 180)
+		(at 163.83 30.48 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "0126b969-4002-4931-9834-b4953e233dc7")
 	)
@@ -1872,12 +1872,12 @@
 		(uuid "754adc28-e8bb-4e57-afb2-3346e9632ba7")
 	)
 	(label "IN_8"
-		(at 163.83 22.86 180)
+		(at 163.83 22.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "7bb6b15f-33e4-49d1-b05a-6cad95698ce5")
 	)
@@ -2082,12 +2082,12 @@
 		(uuid "bc3c633e-9691-4418-9a98-f3223fa42b65")
 	)
 	(label "SW_COM_8"
-		(at 156.21 30.48 0)
+		(at 156.21 30.48 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "bc45f185-a397-4908-b49e-4af4f6d604a7")
 	)
@@ -2352,12 +2352,12 @@
 		(uuid "e059d1dd-5360-4008-a4ec-1a74e5250923")
 	)
 	(label "SW_COM_9"
-		(at 156.21 43.18 0)
+		(at 156.21 43.18 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "e5bb8b4f-7ac2-4673-97d8-f9313ea24c64")
 	)
@@ -2392,12 +2392,12 @@
 		(uuid "efee2cca-721f-49eb-8ce5-a8033cb82914")
 	)
 	(label "SW_COM_8"
-		(at 156.21 22.86 0)
+		(at 156.21 22.86 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "f3b70e35-1a5a-42f4-a843-7f12e23d2818")
 	)
@@ -7955,7 +7955,7 @@
 			)
 		)
 		(property "Value" "LED_Red_5mm"
-			(at 187.96 26.67 0)
+			(at 187.96 26.162 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
