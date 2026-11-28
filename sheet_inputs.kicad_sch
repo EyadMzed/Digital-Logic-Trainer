@@ -1193,6 +1193,16 @@
 	)
 	(wire
 		(pts
+			(xy 193.04 50.8) (xy 191.77 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d098fec-d05a-4ba7-ba75-f14ca0baf664")
+	)
+	(wire
+		(pts
 			(xy 237.49 78.74) (xy 241.3 78.74)
 		)
 		(stroke
@@ -1260,6 +1270,16 @@
 			(type default)
 		)
 		(uuid "d3d0e483-42f7-4862-a12a-9da01be791e5")
+	)
+	(wire
+		(pts
+			(xy 193.04 30.48) (xy 191.77 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3d58e7f-004d-4944-bba3-914f1db2faca")
 	)
 	(wire
 		(pts
@@ -1682,12 +1702,12 @@
 		(uuid "5c3352a3-fbea-4dab-8bbc-fde07dfb9a34")
 	)
 	(label "IN_LED_A_8"
-		(at 191.77 30.48 180)
+		(at 193.04 30.48 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "5caada05-7bd8-43c4-a453-dfafb43118a9")
 	)
@@ -2232,12 +2252,12 @@
 		(uuid "cf83b356-61b0-4b83-99d8-86406012e285")
 	)
 	(label "IN_LED_A_9"
-		(at 191.77 50.8 180)
+		(at 193.04 50.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "d0b95bb2-ce03-497c-9e7a-190500c48383")
 	)
@@ -2697,12 +2717,12 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 184.15 50.8 0)
+		(at 184.15 50.8 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "3609fb92-844a-44c3-9a43-c18b298aef78")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -3137,12 +3157,12 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 184.15 30.48 0)
+		(at 184.15 30.48 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "bc2d33f0-1f9f-407b-ba48-b050b0846179")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
