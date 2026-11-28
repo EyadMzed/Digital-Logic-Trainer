@@ -1203,13 +1203,13 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 111.76) (xy 184.15 111.76)
+			(xy 193.04 152.4) (xy 191.77 152.4)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ac1d9e90-f52c-449c-9ec4-5c6f77e7c78a")
+		(uuid "a5bf3048-564d-4eac-b1ea-9fca6047420f")
 	)
 	(wire
 		(pts
@@ -1372,12 +1372,12 @@
 		(uuid "16fa624b-891f-4773-804e-2b8fa9248923")
 	)
 	(label "IN_LED_A_14"
-		(at 191.77 152.4 180)
+		(at 193.04 152.4 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "1c565375-39b7-4577-9053-ffbe8a27f6b8")
 	)
@@ -2501,12 +2501,12 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 184.15 152.4 0)
+		(at 184.15 152.4 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "0ff7c427-2ff7-4e5e-8c01-c85f07a87c3f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -3051,12 +3051,12 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 184.15 132.08 0)
+		(at 184.15 132.08 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "a71f888f-52e5-4a9f-b3dd-342b23a31509")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -3227,7 +3227,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 182.88 111.76 180)
+		(at 184.15 111.76 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3236,7 +3236,7 @@
 		)
 		(uuid "d0c7ee1b-27ec-4944-961d-8087843ee0b9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 182.88 111.76 0)
+			(at 184.15 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
