@@ -1642,12 +1642,12 @@
 		(uuid "55d42e28-541d-4eab-9cc6-a7a3f068e405")
 	)
 	(label "SW_COM_5"
-		(at 30.48 127 0)
+		(at 30.48 127 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "55df2e33-b659-41c0-8663-283a967da004")
 	)
@@ -2112,12 +2112,12 @@
 		(uuid "c1d919e1-b9a2-4976-8082-4c6627260a73")
 	)
 	(label "SW_COM_4"
-		(at 30.48 106.68 0)
+		(at 30.48 106.68 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "c3eeb079-9a95-4832-aa68-4697c5940291")
 	)
@@ -2453,12 +2453,12 @@
 	)
 	(global_label "VCC_5V"
 		(shape bidirectional)
-		(at 40.64 104.14 180)
+		(at 40.64 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "031952d4-745a-4dda-90f7-94aea66927ca")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -2470,6 +2470,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 	)
@@ -2678,12 +2679,12 @@
 	)
 	(global_label "VCC_5V"
 		(shape bidirectional)
-		(at 40.64 124.46 180)
+		(at 40.64 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "2b500af3-a73d-46a2-8ad7-2b5720f744b8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -2695,6 +2696,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 	)
@@ -3088,12 +3090,12 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 40.64 129.54 180)
+		(at 40.64 129.54 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "a3bb330e-c67b-45e7-af70-cd5a4c267003")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -3105,6 +3107,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 	)
@@ -3337,12 +3340,12 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 40.64 88.9 180)
+		(at 40.64 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "d60000a4-e69a-4222-8204-b26d7e99bcff")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -3354,6 +3357,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 	)
@@ -3382,12 +3386,12 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 40.64 109.22 180)
+		(at 40.64 109.22 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "ef72d67f-6c92-413d-a90e-e388e4794d91")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -3399,6 +3403,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 	)
