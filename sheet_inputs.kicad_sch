@@ -6126,7 +6126,7 @@
 			)
 		)
 		(property "Value" "LED_Red_5mm"
-			(at 187.96 45.72 0)
+			(at 187.96 45.212 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7159,7 +7159,7 @@
 			)
 		)
 		(property "Value" "LED_Red_5mm"
-			(at 187.96 67.31 0)
+			(at 188.214 66.802 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
