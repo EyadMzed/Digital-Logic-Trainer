@@ -3519,7 +3519,7 @@
 		(dnp no)
 		(uuid "035b4f56-dde8-425f-abe3-1044919f49fb")
 		(property "Reference" "R127"
-			(at 160.02 68.58 0)
+			(at 160.02 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3529,7 +3529,7 @@
 			)
 		)
 		(property "Value" "330R"
-			(at 160.02 67.31 0)
+			(at 160.02 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5117,7 +5117,7 @@
 		(dnp no)
 		(uuid "511b0a69-9455-4185-848f-c98276cd8254")
 		(property "Reference" "R112"
-			(at 160.02 80.01 0)
+			(at 160.02 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5127,7 +5127,7 @@
 			)
 		)
 		(property "Value" "220R"
-			(at 160.02 78.74 0)
+			(at 160.02 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6590,7 +6590,7 @@
 		(dnp no)
 		(uuid "8f3e352f-478a-4151-bfe6-9284c04a4016")
 		(property "Reference" "R111"
-			(at 160.02 59.69 0)
+			(at 160.02 59.69 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6600,7 +6600,7 @@
 			)
 		)
 		(property "Value" "220R"
-			(at 160.02 58.42 0)
+			(at 160.02 58.42 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7307,7 +7307,7 @@
 		(dnp no)
 		(uuid "b6a0780b-c438-4280-a477-9a4e648866ef")
 		(property "Reference" "R128"
-			(at 160.02 88.9 0)
+			(at 160.02 88.9 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7317,7 +7317,7 @@
 			)
 		)
 		(property "Value" "330R"
-			(at 160.02 87.63 0)
+			(at 160.02 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
