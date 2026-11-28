@@ -3026,12 +3026,12 @@
 		(uuid "9e4c6b96-7434-4a5f-9b69-8aa37216bcb8")
 	)
 	(label "V9_RAW"
-		(at 114.3 50.8 0)
+		(at 114.3 50.8 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "9edc09ca-d6ab-49a9-8047-e2c9d21e3ea6")
 	)
@@ -3146,12 +3146,12 @@
 		(uuid "ef9c7db6-fac1-4911-954f-263c45b2ab11")
 	)
 	(label "V5_PREFUSE"
-		(at 139.7 50.8 0)
+		(at 139.7 50.8 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "f59e78f9-5e73-405b-be21-ed715c2994dd")
 	)
@@ -3959,12 +3959,12 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 114.3 53.34 0)
+		(at 114.3 53.34 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "d62020f0-f71c-452e-b1e0-b80640d6e0c0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -3976,6 +3976,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 	)
