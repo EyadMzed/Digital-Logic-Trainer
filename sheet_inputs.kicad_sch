@@ -1103,7 +1103,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 91.44) (xy 191.77 91.44)
+			(xy 204.47 86.36) (xy 203.2 86.36)
 		)
 		(stroke
 			(width 0)
@@ -1193,7 +1193,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 50.8) (xy 191.77 50.8)
+			(xy 204.47 45.72) (xy 203.2 45.72)
 		)
 		(stroke
 			(width 0)
@@ -1213,7 +1213,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 111.76) (xy 191.77 111.76)
+			(xy 204.47 106.68) (xy 203.2 106.68)
 		)
 		(stroke
 			(width 0)
@@ -1223,7 +1223,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 152.4) (xy 191.77 152.4)
+			(xy 204.47 147.32) (xy 203.2 147.32)
 		)
 		(stroke
 			(width 0)
@@ -1263,7 +1263,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 71.12) (xy 191.77 71.12)
+			(xy 204.47 66.04) (xy 203.2 66.04)
 		)
 		(stroke
 			(width 0)
@@ -1273,7 +1273,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 30.48) (xy 191.77 30.48)
+			(xy 204.47 25.4) (xy 203.2 25.4)
 		)
 		(stroke
 			(width 0)
@@ -1323,7 +1323,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 132.08) (xy 191.77 132.08)
+			(xy 204.47 127) (xy 203.2 127)
 		)
 		(stroke
 			(width 0)
@@ -1412,7 +1412,7 @@
 		(uuid "16fa624b-891f-4773-804e-2b8fa9248923")
 	)
 	(label "IN_LED_A_14"
-		(at 193.04 152.4 0)
+		(at 204.47 147.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1502,7 +1502,7 @@
 		(uuid "3b804cb7-8c39-4672-8a22-070c03569419")
 	)
 	(label "IN_LED_A_10"
-		(at 193.04 71.12 0)
+		(at 204.47 66.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1562,7 +1562,7 @@
 		(uuid "40d2d9af-1f0a-41f0-82bd-cca6a9d9d060")
 	)
 	(label "IN_LED_A_13"
-		(at 193.04 132.08 0)
+		(at 204.47 127 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1632,12 +1632,12 @@
 		(uuid "52a20d47-c875-49e1-ad43-80a72748301a")
 	)
 	(label "IN_LED_A_15"
-		(at 191.77 172.72 180)
+		(at 203.2 158.75 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "55d42e28-541d-4eab-9cc6-a7a3f068e405")
 	)
@@ -1702,7 +1702,7 @@
 		(uuid "5c3352a3-fbea-4dab-8bbc-fde07dfb9a34")
 	)
 	(label "IN_LED_A_8"
-		(at 193.04 30.48 0)
+		(at 204.47 25.4 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1892,7 +1892,7 @@
 		(uuid "7bd3a183-fb33-4ee8-a1b3-2bff4d4ac08c")
 	)
 	(label "IN_LED_A_12"
-		(at 193.04 111.76 0)
+		(at 204.47 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2252,7 +2252,7 @@
 		(uuid "cf83b356-61b0-4b83-99d8-86406012e285")
 	)
 	(label "IN_LED_A_9"
-		(at 193.04 50.8 0)
+		(at 204.47 45.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2292,7 +2292,7 @@
 		(uuid "d8870e5e-6a01-42d4-a9f1-d0cc9194a08a")
 	)
 	(label "IN_LED_A_11"
-		(at 193.04 91.44 0)
+		(at 204.47 86.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2545,7 +2545,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 184.15 152.4 180)
+		(at 195.58 147.32 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2554,7 +2554,7 @@
 		)
 		(uuid "0ff7c427-2ff7-4e5e-8c01-c85f07a87c3f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 184.15 152.4 0)
+			(at 195.58 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2659,7 +2659,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 184.15 91.44 180)
+		(at 195.58 86.36 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2668,7 +2668,7 @@
 		)
 		(uuid "2a5de7f6-135e-4ae5-81b0-2b39b2319a5b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 184.15 91.44 0)
+			(at 195.58 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2727,7 +2727,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 184.15 50.8 180)
+		(at 195.58 45.72 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2736,7 +2736,7 @@
 		)
 		(uuid "3609fb92-844a-44c3-9a43-c18b298aef78")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 184.15 50.8 0)
+			(at 195.58 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3117,7 +3117,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 184.15 132.08 180)
+		(at 195.58 127 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3126,7 +3126,7 @@
 		)
 		(uuid "a71f888f-52e5-4a9f-b3dd-342b23a31509")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 184.15 132.08 0)
+			(at 195.58 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3185,7 +3185,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 184.15 30.48 180)
+		(at 195.58 25.4 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3194,7 +3194,7 @@
 		)
 		(uuid "bc2d33f0-1f9f-407b-ba48-b050b0846179")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 184.15 30.48 0)
+			(at 195.58 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3299,7 +3299,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 184.15 111.76 180)
+		(at 195.58 106.68 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3308,7 +3308,7 @@
 		)
 		(uuid "d0c7ee1b-27ec-4944-961d-8087843ee0b9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 184.15 111.76 0)
+			(at 195.58 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3413,16 +3413,16 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 184.15 172.72 0)
+		(at 195.58 158.75 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "f006e887-0762-42d9-b082-ac1b6b633e8c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 184.15 172.72 0)
+			(at 195.58 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3430,6 +3430,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 	)
@@ -3504,7 +3505,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 184.15 71.12 180)
+		(at 195.58 66.04 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3513,7 +3514,7 @@
 		)
 		(uuid "f73dbdb6-7a2f-459d-933f-8c87b004ad1c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 184.15 71.12 0)
+			(at 195.58 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3628,7 +3629,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 187.96 152.4 0)
+		(at 199.39 147.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3638,7 +3639,7 @@
 		(dnp no)
 		(uuid "0b9916d0-934f-4581-817e-cdd09de92b29")
 		(property "Reference" "D115"
-			(at 187.96 149.86 0)
+			(at 199.39 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3648,7 +3649,7 @@
 			)
 		)
 		(property "Value" "LED_Red_5mm"
-			(at 187.96 148.59 0)
+			(at 199.39 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3658,7 +3659,7 @@
 			)
 		)
 		(property "Footprint" "LED_THT:LED_D5.0mm"
-			(at 187.96 152.4 0)
+			(at 199.39 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3669,7 +3670,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 187.96 152.4 0)
+			(at 199.39 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3680,7 +3681,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 187.96 152.4 0)
+			(at 199.39 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4588,7 +4589,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 187.96 91.44 0)
+		(at 199.39 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4598,7 +4599,7 @@
 		(dnp no)
 		(uuid "3ca0c1b6-8fcc-4797-90ef-8993669e6ea6")
 		(property "Reference" "D112"
-			(at 187.96 88.9 0)
+			(at 199.39 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4608,7 +4609,7 @@
 			)
 		)
 		(property "Value" "LED_Red_5mm"
-			(at 187.96 87.63 0)
+			(at 199.39 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4618,7 +4619,7 @@
 			)
 		)
 		(property "Footprint" "LED_THT:LED_D5.0mm"
-			(at 187.96 91.44 0)
+			(at 199.39 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4629,7 +4630,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 187.96 91.44 0)
+			(at 199.39 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4640,7 +4641,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 187.96 91.44 0)
+			(at 199.39 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4986,7 +4987,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 187.96 172.72 0)
+		(at 199.39 158.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4996,7 +4997,7 @@
 		(dnp no)
 		(uuid "4d7367d1-3b9a-4276-8a33-e170c3f2c7d6")
 		(property "Reference" "D116"
-			(at 187.96 170.18 0)
+			(at 199.39 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5006,7 +5007,7 @@
 			)
 		)
 		(property "Value" "LED_Red_5mm"
-			(at 187.96 168.91 0)
+			(at 199.39 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5016,7 +5017,7 @@
 			)
 		)
 		(property "Footprint" "LED_THT:LED_D5.0mm"
-			(at 187.96 172.72 0)
+			(at 199.39 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5027,7 +5028,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 187.96 172.72 0)
+			(at 199.39 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5038,7 +5039,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 187.96 172.72 0)
+			(at 199.39 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6146,7 +6147,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 187.96 50.8 0)
+		(at 199.39 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6156,7 +6157,7 @@
 		(dnp no)
 		(uuid "7ab5b525-d687-4def-afc8-2ac3769fdaeb")
 		(property "Reference" "D110"
-			(at 187.96 46.99 0)
+			(at 199.39 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6166,7 +6167,7 @@
 			)
 		)
 		(property "Value" "LED_Red_5mm"
-			(at 187.96 45.212 0)
+			(at 199.39 40.132 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6176,7 +6177,7 @@
 			)
 		)
 		(property "Footprint" "LED_THT:LED_D5.0mm"
-			(at 187.96 50.8 0)
+			(at 199.39 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6187,7 +6188,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 187.96 50.8 0)
+			(at 199.39 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6198,7 +6199,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 187.96 50.8 0)
+			(at 199.39 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7179,7 +7180,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 187.96 71.12 0)
+		(at 199.39 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7189,7 +7190,7 @@
 		(dnp no)
 		(uuid "b0269b88-7d48-4f52-9f81-b409b7ebb156")
 		(property "Reference" "D111"
-			(at 187.96 68.58 0)
+			(at 199.39 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7199,7 +7200,7 @@
 			)
 		)
 		(property "Value" "LED_Red_5mm"
-			(at 188.214 66.802 0)
+			(at 199.644 61.722 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7209,7 +7210,7 @@
 			)
 		)
 		(property "Footprint" "LED_THT:LED_D5.0mm"
-			(at 187.96 71.12 0)
+			(at 199.39 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7220,7 +7221,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 187.96 71.12 0)
+			(at 199.39 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7231,7 +7232,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 187.96 71.12 0)
+			(at 199.39 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7577,7 +7578,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 187.96 132.08 0)
+		(at 199.39 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7587,7 +7588,7 @@
 		(dnp no)
 		(uuid "bd57e1c0-97f9-4ed5-bd07-92c1b0ce161d")
 		(property "Reference" "D114"
-			(at 187.96 129.54 0)
+			(at 199.39 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7597,7 +7598,7 @@
 			)
 		)
 		(property "Value" "LED_Red_5mm"
-			(at 187.96 128.27 0)
+			(at 199.39 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7607,7 +7608,7 @@
 			)
 		)
 		(property "Footprint" "LED_THT:LED_D5.0mm"
-			(at 187.96 132.08 0)
+			(at 199.39 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7618,7 +7619,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 187.96 132.08 0)
+			(at 199.39 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7629,7 +7630,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 187.96 132.08 0)
+			(at 199.39 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7975,7 +7976,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 187.96 30.48 0)
+		(at 199.39 25.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7985,7 +7986,7 @@
 		(dnp no)
 		(uuid "cfa2b296-7b65-4cc8-a41b-0fcbf97139b0")
 		(property "Reference" "D109"
-			(at 187.96 27.94 0)
+			(at 199.39 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7995,7 +7996,7 @@
 			)
 		)
 		(property "Value" "LED_Red_5mm"
-			(at 187.96 26.162 0)
+			(at 199.39 21.082 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8005,7 +8006,7 @@
 			)
 		)
 		(property "Footprint" "LED_THT:LED_D5.0mm"
-			(at 187.96 30.48 0)
+			(at 199.39 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8016,7 +8017,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 187.96 30.48 0)
+			(at 199.39 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8027,7 +8028,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 187.96 30.48 0)
+			(at 199.39 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8215,7 +8216,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 187.96 111.76 0)
+		(at 199.39 106.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8225,7 +8226,7 @@
 		(dnp no)
 		(uuid "de67f357-4857-4702-a936-837a257c0513")
 		(property "Reference" "D113"
-			(at 187.96 109.22 0)
+			(at 199.39 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8235,7 +8236,7 @@
 			)
 		)
 		(property "Value" "LED_Red_5mm"
-			(at 187.96 107.95 0)
+			(at 199.39 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8245,7 +8246,7 @@
 			)
 		)
 		(property "Footprint" "LED_THT:LED_D5.0mm"
-			(at 187.96 111.76 0)
+			(at 199.39 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8256,7 +8257,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 187.96 111.76 0)
+			(at 199.39 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8267,7 +8268,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 187.96 111.76 0)
+			(at 199.39 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
