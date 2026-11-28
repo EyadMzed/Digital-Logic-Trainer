@@ -2092,12 +2092,12 @@
 		(uuid "bc45f185-a397-4908-b49e-4af4f6d604a7")
 	)
 	(label "IN_LED_A_2"
-		(at 95.25 71.12 180)
+		(at 95.25 71.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "bf2ea273-02c3-48a9-b9aa-ed4b6b2cd58a")
 	)
@@ -2567,12 +2567,12 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 87.63 71.12 0)
+		(at 87.63 71.12 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "146d98c7-83e3-41b3-a443-142557f41f05")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -2584,6 +2584,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 	)
