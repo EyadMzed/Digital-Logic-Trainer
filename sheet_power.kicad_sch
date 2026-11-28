@@ -3006,12 +3006,12 @@
 		(uuid "92606cc5-02e7-4cdb-a417-6f73017f94b6")
 	)
 	(label "PWR_LED_A"
-		(at 231.14 59.69 270)
+		(at 231.14 59.69 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "9c03070f-7f06-4a0f-97e9-aa4797b8b41b")
 	)
@@ -3542,12 +3542,12 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 231.14 67.31 90)
+		(at 231.14 67.31 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "4d4b9e0b-8ed6-405b-aebd-c30e6036b5f1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
