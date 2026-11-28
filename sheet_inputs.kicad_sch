@@ -1542,12 +1542,12 @@
 		(uuid "4051b5d7-2b4b-4002-869b-b0ad2e10a8bb")
 	)
 	(label "SW_COM_2"
-		(at 30.48 66.04 0)
+		(at 30.48 66.04 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "406cfae8-ea83-4c61-a23d-638be7f67983")
 	)
@@ -1732,12 +1732,12 @@
 		(uuid "637fac18-ee9d-4ffb-bedd-ce748a65f44b")
 	)
 	(label "SW_COM_3"
-		(at 30.48 86.36 0)
+		(at 30.48 86.36 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "63fa1a85-e40b-4cbf-bf75-c2e2c717b43f")
 	)
@@ -2610,12 +2610,12 @@
 	)
 	(global_label "VCC_5V"
 		(shape bidirectional)
-		(at 40.64 63.5 180)
+		(at 40.64 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "2347ecae-cf7c-4e54-960f-a183e7a515bf")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -2627,6 +2627,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 	)
@@ -2903,12 +2904,12 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 40.64 68.58 180)
+		(at 40.64 68.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "77767859-bf10-4fd3-9dd0-0ab96b7995ea")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -2920,6 +2921,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 	)
@@ -3153,12 +3155,12 @@
 	)
 	(global_label "VCC_5V"
 		(shape bidirectional)
-		(at 40.64 83.82 180)
+		(at 40.64 83.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "a779ae23-4f30-41c4-8668-1669279532b2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -3170,6 +3172,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 	)
@@ -3356,12 +3359,12 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 40.64 48.26 180)
+		(at 40.64 48.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "ea453c18-f110-4658-8ecb-7154522b19e9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -3373,6 +3376,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 	)
