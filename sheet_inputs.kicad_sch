@@ -1332,7 +1332,7 @@
 		(uuid "fc2b4c8d-d383-49b9-a875-1ca431c5cda2")
 	)
 	(label "IN_LED_A_8"
-		(at 163.83 30.48 0)
+		(at 167.64 33.02 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1342,7 +1342,7 @@
 		(uuid "0126b969-4002-4931-9834-b4953e233dc7")
 	)
 	(label "SW_COM_10"
-		(at 156.21 71.12 180)
+		(at 160.02 73.66 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1382,7 +1382,7 @@
 		(uuid "11ce069a-a008-4366-be00-b52316daaf7c")
 	)
 	(label "SW_COM_12"
-		(at 156.21 104.14 180)
+		(at 160.02 106.68 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1402,7 +1402,7 @@
 		(uuid "1658bc90-31b9-4dba-815f-8b4a139dd9ab")
 	)
 	(label "IN_10"
-		(at 163.83 63.5 0)
+		(at 167.64 66.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1452,7 +1452,7 @@
 		(uuid "2c329528-ffc9-4772-b947-614800e284dd")
 	)
 	(label "SW_COM_8"
-		(at 127 25.4 180)
+		(at 123.19 30.48 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1472,7 +1472,7 @@
 		(uuid "2e38cfd8-e807-4d6f-a9ec-d8c8648daa13")
 	)
 	(label "SW_COM_12"
-		(at 156.21 111.76 180)
+		(at 160.02 114.3 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1482,7 +1482,7 @@
 		(uuid "334888e2-4aa3-4132-af25-d471f626dc8e")
 	)
 	(label "SW_COM_13"
-		(at 156.21 124.46 180)
+		(at 160.02 127 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1512,7 +1512,7 @@
 		(uuid "3d2035c1-878e-43dd-a257-8936a9378e35")
 	)
 	(label "SW_COM_14"
-		(at 127 147.32 180)
+		(at 123.19 152.4 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1532,7 +1532,7 @@
 		(uuid "3f6717a9-1058-406a-87d9-d69c7e9ff1f2")
 	)
 	(label "SW_COM_15"
-		(at 156.21 172.72 180)
+		(at 160.02 175.26 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1552,7 +1552,7 @@
 		(uuid "406cfae8-ea83-4c61-a23d-638be7f67983")
 	)
 	(label "SW_COM_11"
-		(at 127 86.36 180)
+		(at 123.19 91.44 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1572,7 +1572,7 @@
 		(uuid "435dab63-673a-4443-9158-ab454063c10b")
 	)
 	(label "IN_11"
-		(at 163.83 83.82 0)
+		(at 167.64 86.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1602,7 +1602,7 @@
 		(uuid "4a3561c5-a1c9-4278-82e6-ca7004e45ce1")
 	)
 	(label "IN_15"
-		(at 163.83 165.1 0)
+		(at 167.64 167.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1662,7 +1662,7 @@
 		(uuid "568f8feb-73e5-4022-a87a-b3a47edadf98")
 	)
 	(label "SW_COM_13"
-		(at 156.21 132.08 180)
+		(at 160.02 134.62 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1682,7 +1682,7 @@
 		(uuid "5aa5d448-face-4a4e-a2ae-b4a85b7b99d9")
 	)
 	(label "SW_COM_15"
-		(at 156.21 165.1 180)
+		(at 160.02 167.64 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1722,7 +1722,7 @@
 		(uuid "61dc1945-7c61-40a6-994d-8b45604f526c")
 	)
 	(label "SW_COM_9"
-		(at 127 45.72 180)
+		(at 123.19 50.8 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1772,7 +1772,7 @@
 		(uuid "6b747b79-268d-482a-980a-0ff89f311318")
 	)
 	(label "SW_COM_9"
-		(at 156.21 50.8 180)
+		(at 160.02 53.34 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1822,7 +1822,7 @@
 		(uuid "6f0a4031-842b-4f08-afd7-362d805c495d")
 	)
 	(label "SW_COM_14"
-		(at 156.21 144.78 180)
+		(at 160.02 147.32 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1862,7 +1862,7 @@
 		(uuid "74c8eace-2969-41d5-9b8c-728807a6b3e5")
 	)
 	(label "SW_COM_11"
-		(at 156.21 91.44 180)
+		(at 160.02 93.98 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1872,7 +1872,7 @@
 		(uuid "754adc28-e8bb-4e57-afb2-3346e9632ba7")
 	)
 	(label "IN_8"
-		(at 163.83 22.86 0)
+		(at 167.64 25.4 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1902,7 +1902,7 @@
 		(uuid "7cb2bdd2-ca78-4878-8977-a6872f82ca9c")
 	)
 	(label "IN_LED_A_12"
-		(at 163.83 111.76 0)
+		(at 167.64 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1952,7 +1952,7 @@
 		(uuid "87718f46-7b10-4fdd-b3be-8a3983a9897a")
 	)
 	(label "IN_14"
-		(at 163.83 144.78 0)
+		(at 167.64 147.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1992,7 +1992,7 @@
 		(uuid "9e03b1af-457b-4473-939a-a68697586698")
 	)
 	(label "SW_COM_14"
-		(at 156.21 152.4 180)
+		(at 160.02 154.94 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2002,7 +2002,7 @@
 		(uuid "aa13a090-5a7a-49e7-b2f7-3082fe11b60f")
 	)
 	(label "IN_LED_A_10"
-		(at 163.83 71.12 0)
+		(at 167.64 73.66 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2022,7 +2022,7 @@
 		(uuid "ab82e8c8-c323-462e-acef-a84d29514bc2")
 	)
 	(label "SW_COM_11"
-		(at 156.21 83.82 180)
+		(at 160.02 86.36 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2042,7 +2042,7 @@
 		(uuid "ada4f9b8-bd81-4714-82c8-1d958390f547")
 	)
 	(label "IN_LED_A_11"
-		(at 163.83 91.44 0)
+		(at 167.64 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2062,7 +2062,7 @@
 		(uuid "b592bb15-1661-478a-968e-1beb8c72ed56")
 	)
 	(label "IN_13"
-		(at 163.83 124.46 0)
+		(at 167.64 127 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2082,7 +2082,7 @@
 		(uuid "bc3c633e-9691-4418-9a98-f3223fa42b65")
 	)
 	(label "SW_COM_8"
-		(at 156.21 30.48 180)
+		(at 160.02 33.02 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2102,7 +2102,7 @@
 		(uuid "bf2ea273-02c3-48a9-b9aa-ed4b6b2cd58a")
 	)
 	(label "IN_9"
-		(at 163.83 43.18 0)
+		(at 167.64 45.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2122,7 +2122,7 @@
 		(uuid "c3eeb079-9a95-4832-aa68-4697c5940291")
 	)
 	(label "IN_LED_A_14"
-		(at 163.83 152.4 0)
+		(at 167.64 154.94 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2142,7 +2142,7 @@
 		(uuid "c4a5b995-aefb-4dbb-9232-2dc3e204df9b")
 	)
 	(label "SW_COM_10"
-		(at 127 66.04 180)
+		(at 123.19 71.12 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2172,7 +2172,7 @@
 		(uuid "c83c84e1-21d9-4cf8-a4ac-ab63b3127a93")
 	)
 	(label "SW_COM_13"
-		(at 127 127 180)
+		(at 123.19 132.08 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2182,7 +2182,7 @@
 		(uuid "c863a037-81cf-4324-a471-9d4e0d562ddf")
 	)
 	(label "SW_COM_15"
-		(at 127 167.64 180)
+		(at 123.19 172.72 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2192,7 +2192,7 @@
 		(uuid "c9bacbca-7824-4a30-874b-6bf422e98241")
 	)
 	(label "SW_COM_12"
-		(at 127 106.68 180)
+		(at 123.19 111.76 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2202,7 +2202,7 @@
 		(uuid "cb4f233f-7607-4e31-b75e-74b3e00d0c6d")
 	)
 	(label "IN_LED_A_9"
-		(at 163.83 50.8 0)
+		(at 167.64 53.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2242,7 +2242,7 @@
 		(uuid "ce3aab05-c723-4a84-8ea9-1874b7cd7983")
 	)
 	(label "IN_LED_A_13"
-		(at 163.83 132.08 0)
+		(at 167.64 134.62 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2342,7 +2342,7 @@
 		(uuid "dfd30b84-473f-412b-9236-4c002f0b877e")
 	)
 	(label "IN_LED_A_15"
-		(at 163.83 172.72 0)
+		(at 167.64 175.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2352,7 +2352,7 @@
 		(uuid "e059d1dd-5360-4008-a4ec-1a74e5250923")
 	)
 	(label "SW_COM_9"
-		(at 156.21 43.18 180)
+		(at 160.02 45.72 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2392,7 +2392,7 @@
 		(uuid "efee2cca-721f-49eb-8ce5-a8033cb82914")
 	)
 	(label "SW_COM_8"
-		(at 156.21 22.86 180)
+		(at 160.02 25.4 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2412,7 +2412,7 @@
 		(uuid "f9d6afa2-2234-4fa7-a24d-86f6b1a22696")
 	)
 	(label "SW_COM_10"
-		(at 156.21 63.5 180)
+		(at 160.02 66.04 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2442,7 +2442,7 @@
 		(uuid "fc2868b1-3192-4c73-b51c-396ec51dc3ef")
 	)
 	(label "IN_12"
-		(at 163.83 104.14 0)
+		(at 167.64 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2590,7 +2590,7 @@
 	)
 	(global_label "VCC_5V"
 		(shape bidirectional)
-		(at 137.16 165.1 0)
+		(at 133.35 170.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2599,7 +2599,7 @@
 		)
 		(uuid "19a00820-5760-4c4e-9571-a0c0d31e560a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 137.16 165.1 0)
+			(at 133.35 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2636,7 +2636,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 137.16 48.26 0)
+		(at 133.35 53.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2645,7 +2645,7 @@
 		)
 		(uuid "23bbc4b4-374f-4ced-b217-c786d4f3a206")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 137.16 48.26 0)
+			(at 133.35 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2749,7 +2749,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 137.16 129.54 0)
+		(at 133.35 134.62 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2758,7 +2758,7 @@
 		)
 		(uuid "4bd21aef-9512-4c51-84da-74e5e26dcb36")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 137.16 129.54 0)
+			(at 133.35 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2795,7 +2795,7 @@
 	)
 	(global_label "VCC_5V"
 		(shape bidirectional)
-		(at 137.16 144.78 0)
+		(at 133.35 149.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2804,7 +2804,7 @@
 		)
 		(uuid "4eba4872-0a5e-40bf-ba91-95ad4a36d60d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 137.16 144.78 0)
+			(at 133.35 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2818,7 +2818,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 137.16 109.22 0)
+		(at 133.35 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2827,7 +2827,7 @@
 		)
 		(uuid "511da3da-62d8-41ff-b850-a1d652d75b5d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 137.16 109.22 0)
+			(at 133.35 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2933,7 +2933,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 137.16 68.58 0)
+		(at 133.35 73.66 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2942,7 +2942,7 @@
 		)
 		(uuid "86895a14-6364-4715-9ff1-cada88fba477")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 137.16 68.58 0)
+			(at 133.35 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2979,7 +2979,7 @@
 	)
 	(global_label "VCC_5V"
 		(shape bidirectional)
-		(at 137.16 63.5 0)
+		(at 133.35 68.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2988,7 +2988,7 @@
 		)
 		(uuid "9415c357-9fcb-44f5-84fb-a0a43a87ab2a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 137.16 63.5 0)
+			(at 133.35 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3002,7 +3002,7 @@
 	)
 	(global_label "VCC_5V"
 		(shape bidirectional)
-		(at 137.16 43.18 0)
+		(at 133.35 48.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3011,7 +3011,7 @@
 		)
 		(uuid "96134788-e68d-4ae0-97cc-d4625c6d0e7b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 137.16 43.18 0)
+			(at 133.35 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3139,7 +3139,7 @@
 	)
 	(global_label "VCC_5V"
 		(shape bidirectional)
-		(at 137.16 124.46 0)
+		(at 133.35 129.54 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3148,7 +3148,7 @@
 		)
 		(uuid "a7276bc1-2409-4aee-a0ad-86e2a84ba75b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 137.16 124.46 0)
+			(at 133.35 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3207,7 +3207,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 137.16 27.94 0)
+		(at 133.35 33.02 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3216,7 +3216,7 @@
 		)
 		(uuid "bcf4e774-1e47-47b3-b012-83716bc5d2b5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 137.16 27.94 0)
+			(at 133.35 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3253,7 +3253,7 @@
 	)
 	(global_label "VCC_5V"
 		(shape bidirectional)
-		(at 137.16 22.86 0)
+		(at 133.35 27.94 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3262,7 +3262,7 @@
 		)
 		(uuid "cf58d643-a634-4a7c-b562-82fcd6625424")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 137.16 22.86 0)
+			(at 133.35 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3276,7 +3276,7 @@
 	)
 	(global_label "VCC_5V"
 		(shape bidirectional)
-		(at 137.16 104.14 0)
+		(at 133.35 109.22 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3285,7 +3285,7 @@
 		)
 		(uuid "cff56083-c2b0-45a1-bb79-ac3e8ab9cee5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 137.16 104.14 0)
+			(at 133.35 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3321,7 +3321,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 137.16 149.86 0)
+		(at 133.35 154.94 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3330,7 +3330,7 @@
 		)
 		(uuid "d482dd04-912d-4284-bc25-64ba5d4d6c30")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 137.16 149.86 0)
+			(at 133.35 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3436,7 +3436,7 @@
 	)
 	(global_label "VCC_5V"
 		(shape bidirectional)
-		(at 137.16 83.82 0)
+		(at 133.35 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3445,7 +3445,7 @@
 		)
 		(uuid "f02dacaa-9cdd-45b4-8a76-992af71eaddb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 137.16 83.82 0)
+			(at 133.35 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3482,7 +3482,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 137.16 88.9 0)
+		(at 133.35 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3491,7 +3491,7 @@
 		)
 		(uuid "f70196e7-5df6-4718-8be2-e350f6a1de6b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 137.16 88.9 0)
+			(at 133.35 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3527,7 +3527,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 137.16 170.18 0)
+		(at 133.35 175.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3536,7 +3536,7 @@
 		)
 		(uuid "f8daa722-76a9-40c2-ac97-3fe73335dbf5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 137.16 170.18 0)
+			(at 133.35 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3550,7 +3550,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 160.02 71.12 90)
+		(at 163.83 73.66 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3560,7 +3560,7 @@
 		(dnp no)
 		(uuid "035b4f56-dde8-425f-abe3-1044919f49fb")
 		(property "Reference" "R127"
-			(at 160.02 68.58 90)
+			(at 163.83 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3570,7 +3570,7 @@
 			)
 		)
 		(property "Value" "330R"
-			(at 160.02 67.31 90)
+			(at 163.83 69.85 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3580,7 +3580,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 160.02 72.898 90)
+			(at 163.83 75.438 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3591,7 +3591,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 71.12 0)
+			(at 163.83 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3602,7 +3602,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 160.02 71.12 0)
+			(at 163.83 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4191,7 +4191,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 160.02 124.46 90)
+		(at 163.83 127 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4201,7 +4201,7 @@
 		(dnp no)
 		(uuid "26b3f8f7-4f92-4e81-89f1-e46809e5aaad")
 		(property "Reference" "R114"
-			(at 160.02 121.92 90)
+			(at 163.83 124.46 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4211,7 +4211,7 @@
 			)
 		)
 		(property "Value" "220R"
-			(at 160.02 120.65 90)
+			(at 163.83 123.19 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4221,7 +4221,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 160.02 126.238 90)
+			(at 163.83 128.778 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4232,7 +4232,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 124.46 0)
+			(at 163.83 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4243,7 +4243,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 160.02 124.46 0)
+			(at 163.83 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4270,7 +4270,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_SPDT")
-		(at 132.08 86.36 0)
+		(at 128.27 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4280,7 +4280,7 @@
 		(dnp no)
 		(uuid "29872e63-f870-4b25-95ec-8ddd89348ce4")
 		(property "Reference" "SW12"
-			(at 132.08 80.01 0)
+			(at 128.27 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4290,7 +4290,7 @@
 			)
 		)
 		(property "Value" "SPDT_ON-ON"
-			(at 132.08 78.74 0)
+			(at 128.27 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4300,7 +4300,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q"
-			(at 132.08 86.36 0)
+			(at 128.27 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4311,7 +4311,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 78.74 0)
+			(at 128.27 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4322,7 +4322,7 @@
 			)
 		)
 		(property "Description" "Switch, single pole double throw"
-			(at 132.08 86.36 0)
+			(at 128.27 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4431,7 +4431,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 160.02 152.4 90)
+		(at 163.83 154.94 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4441,7 +4441,7 @@
 		(dnp no)
 		(uuid "312f191c-ce96-4144-8d9b-67948dbeae6d")
 		(property "Reference" "R131"
-			(at 160.02 149.86 90)
+			(at 163.83 152.4 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4451,7 +4451,7 @@
 			)
 		)
 		(property "Value" "330R"
-			(at 160.02 148.59 90)
+			(at 163.83 151.13 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4461,7 +4461,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 160.02 154.178 90)
+			(at 163.83 156.718 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4472,7 +4472,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 152.4 0)
+			(at 163.83 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4483,7 +4483,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 160.02 152.4 0)
+			(at 163.83 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4826,7 +4826,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 160.02 111.76 90)
+		(at 163.83 114.3 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4836,7 +4836,7 @@
 		(dnp no)
 		(uuid "48e39128-df88-4309-94ad-c72f1085ea6f")
 		(property "Reference" "R129"
-			(at 160.02 109.22 90)
+			(at 163.83 111.76 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4846,7 +4846,7 @@
 			)
 		)
 		(property "Value" "330R"
-			(at 160.02 107.95 90)
+			(at 163.83 110.49 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4856,7 +4856,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 160.02 113.538 90)
+			(at 163.83 116.078 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4867,7 +4867,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 111.76 0)
+			(at 163.83 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4878,7 +4878,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 160.02 111.76 0)
+			(at 163.83 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4905,7 +4905,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_SPDT")
-		(at 132.08 66.04 0)
+		(at 128.27 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4915,7 +4915,7 @@
 		(dnp no)
 		(uuid "48ee287e-a9a6-427c-bf0b-302a063e5aa3")
 		(property "Reference" "SW11"
-			(at 132.08 60.96 0)
+			(at 128.27 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4925,7 +4925,7 @@
 			)
 		)
 		(property "Value" "SPDT_ON-ON"
-			(at 132.08 59.69 0)
+			(at 128.27 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4935,7 +4935,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q"
-			(at 132.08 66.04 0)
+			(at 128.27 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4946,7 +4946,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 58.42 0)
+			(at 128.27 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4957,7 +4957,7 @@
 			)
 		)
 		(property "Description" "Switch, single pole double throw"
-			(at 132.08 66.04 0)
+			(at 128.27 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5148,7 +5148,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 160.02 83.82 90)
+		(at 163.83 86.36 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5158,7 +5158,7 @@
 		(dnp no)
 		(uuid "511b0a69-9455-4185-848f-c98276cd8254")
 		(property "Reference" "R112"
-			(at 160.02 80.01 90)
+			(at 163.83 82.55 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5168,7 +5168,7 @@
 			)
 		)
 		(property "Value" "220R"
-			(at 160.02 78.74 90)
+			(at 163.83 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5178,7 +5178,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 160.02 85.598 90)
+			(at 163.83 88.138 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5189,7 +5189,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 83.82 0)
+			(at 163.83 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5200,7 +5200,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 160.02 83.82 0)
+			(at 163.83 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5306,7 +5306,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_SPDT")
-		(at 132.08 45.72 0)
+		(at 128.27 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5316,7 +5316,7 @@
 		(dnp no)
 		(uuid "5a2e57df-9a8d-495c-a558-9b5c3df1d77d")
 		(property "Reference" "SW10"
-			(at 132.08 39.37 0)
+			(at 128.27 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5326,7 +5326,7 @@
 			)
 		)
 		(property "Value" "SPDT_ON-ON"
-			(at 132.08 38.1 0)
+			(at 128.27 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5336,7 +5336,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q"
-			(at 132.08 45.72 0)
+			(at 128.27 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5347,7 +5347,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 38.1 0)
+			(at 128.27 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5358,7 +5358,7 @@
 			)
 		)
 		(property "Description" "Switch, single pole double throw"
-			(at 132.08 45.72 0)
+			(at 128.27 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5625,7 +5625,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_SPDT")
-		(at 132.08 167.64 0)
+		(at 128.27 172.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5635,7 +5635,7 @@
 		(dnp no)
 		(uuid "6568a487-3198-4383-b518-fdcdde2235fe")
 		(property "Reference" "SW16"
-			(at 132.08 161.29 0)
+			(at 128.27 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5645,7 +5645,7 @@
 			)
 		)
 		(property "Value" "SPDT_ON-ON"
-			(at 132.08 160.02 0)
+			(at 128.27 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5655,7 +5655,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q"
-			(at 132.08 167.64 0)
+			(at 128.27 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5666,7 +5666,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 160.02 0)
+			(at 128.27 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5677,7 +5677,7 @@
 			)
 		)
 		(property "Description" "Switch, single pole double throw"
-			(at 132.08 167.64 0)
+			(at 128.27 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5947,7 +5947,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 160.02 172.72 90)
+		(at 163.83 175.26 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5957,7 +5957,7 @@
 		(dnp no)
 		(uuid "777867b9-ec35-4722-88f9-a0d8b0069809")
 		(property "Reference" "R132"
-			(at 160.02 170.434 90)
+			(at 163.83 172.974 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5967,7 +5967,7 @@
 			)
 		)
 		(property "Value" "330R"
-			(at 160.02 175.006 90)
+			(at 163.83 177.546 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5977,7 +5977,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 160.02 174.498 90)
+			(at 163.83 177.038 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5988,7 +5988,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 172.72 0)
+			(at 163.83 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5999,7 +5999,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 160.02 172.72 0)
+			(at 163.83 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6384,7 +6384,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 160.02 144.78 90)
+		(at 163.83 147.32 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6394,7 +6394,7 @@
 		(dnp no)
 		(uuid "8a616c32-623e-43a5-bc5c-cb71817e05b4")
 		(property "Reference" "R115"
-			(at 160.02 140.97 90)
+			(at 163.83 143.51 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6404,7 +6404,7 @@
 			)
 		)
 		(property "Value" "220R"
-			(at 160.02 139.7 90)
+			(at 163.83 142.24 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6414,7 +6414,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 160.02 146.558 90)
+			(at 163.83 149.098 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6425,7 +6425,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 144.78 0)
+			(at 163.83 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6436,7 +6436,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 160.02 144.78 0)
+			(at 163.83 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6463,7 +6463,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 160.02 165.1 90)
+		(at 163.83 167.64 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6473,7 +6473,7 @@
 		(dnp no)
 		(uuid "8b255b92-7f6b-422e-bd52-f7f9dd3a242b")
 		(property "Reference" "R116"
-			(at 160.274 162.56 90)
+			(at 164.084 165.1 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6483,7 +6483,7 @@
 			)
 		)
 		(property "Value" "220R"
-			(at 160.02 167.132 90)
+			(at 163.83 169.672 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6493,7 +6493,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 160.02 166.878 90)
+			(at 163.83 169.418 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6504,7 +6504,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 165.1 0)
+			(at 163.83 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6515,7 +6515,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 160.02 165.1 0)
+			(at 163.83 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6621,7 +6621,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 160.02 63.5 90)
+		(at 163.83 66.04 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6631,7 +6631,7 @@
 		(dnp no)
 		(uuid "8f3e352f-478a-4151-bfe6-9284c04a4016")
 		(property "Reference" "R111"
-			(at 160.02 59.69 90)
+			(at 163.83 62.23 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6641,7 +6641,7 @@
 			)
 		)
 		(property "Value" "220R"
-			(at 160.02 58.42 90)
+			(at 163.83 60.96 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6651,7 +6651,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 160.02 65.278 90)
+			(at 163.83 67.818 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6662,7 +6662,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 63.5 0)
+			(at 163.83 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6673,7 +6673,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 160.02 63.5 0)
+			(at 163.83 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6700,7 +6700,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 160.02 132.08 90)
+		(at 163.83 134.62 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6710,7 +6710,7 @@
 		(dnp no)
 		(uuid "9b8e8254-b82b-41a9-af69-5db2286fa307")
 		(property "Reference" "R130"
-			(at 160.02 129.54 90)
+			(at 163.83 132.08 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6720,7 +6720,7 @@
 			)
 		)
 		(property "Value" "330R"
-			(at 160.02 128.27 90)
+			(at 163.83 130.81 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6730,7 +6730,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 160.02 133.858 90)
+			(at 163.83 136.398 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6741,7 +6741,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 132.08 0)
+			(at 163.83 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6752,7 +6752,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 160.02 132.08 0)
+			(at 163.83 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6779,7 +6779,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 160.02 50.8 90)
+		(at 163.83 53.34 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6789,7 +6789,7 @@
 		(dnp no)
 		(uuid "a77bd43a-9279-4434-bb7b-aae96323d7aa")
 		(property "Reference" "R126"
-			(at 160.02 46.99 90)
+			(at 163.83 49.53 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6799,7 +6799,7 @@
 			)
 		)
 		(property "Value" "330R"
-			(at 160.02 45.72 90)
+			(at 163.83 48.26 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6809,7 +6809,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 160.02 52.578 90)
+			(at 163.83 55.118 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6820,7 +6820,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 50.8 0)
+			(at 163.83 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6831,7 +6831,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 160.02 50.8 0)
+			(at 163.83 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7016,7 +7016,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_SPDT")
-		(at 132.08 25.4 0)
+		(at 128.27 30.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7026,7 +7026,7 @@
 		(dnp no)
 		(uuid "aaa2f9b4-44f3-4d7b-8a84-067af4bbbdb0")
 		(property "Reference" "SW9"
-			(at 132.08 19.05 0)
+			(at 128.27 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7036,7 +7036,7 @@
 			)
 		)
 		(property "Value" "SPDT_ON-ON"
-			(at 132.08 17.78 0)
+			(at 128.27 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7046,7 +7046,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q"
-			(at 132.08 25.4 0)
+			(at 128.27 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7057,7 +7057,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 17.78 0)
+			(at 128.27 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7068,7 +7068,7 @@
 			)
 		)
 		(property "Description" "Switch, single pole double throw"
-			(at 132.08 25.4 0)
+			(at 128.27 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7338,7 +7338,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 160.02 91.44 90)
+		(at 163.83 93.98 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7348,7 +7348,7 @@
 		(dnp no)
 		(uuid "b6a0780b-c438-4280-a477-9a4e648866ef")
 		(property "Reference" "R128"
-			(at 160.02 88.9 90)
+			(at 163.83 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7358,7 +7358,7 @@
 			)
 		)
 		(property "Value" "330R"
-			(at 160.02 87.63 90)
+			(at 163.83 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7368,7 +7368,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 160.02 93.218 90)
+			(at 163.83 95.758 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7379,7 +7379,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 91.44 0)
+			(at 163.83 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7390,7 +7390,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 160.02 91.44 0)
+			(at 163.83 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7417,7 +7417,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 160.02 43.18 90)
+		(at 163.83 45.72 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7427,7 +7427,7 @@
 		(dnp no)
 		(uuid "bb2affe6-204a-49ff-a5e3-91b0be35bc91")
 		(property "Reference" "R110"
-			(at 160.02 39.37 90)
+			(at 163.83 41.91 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7437,7 +7437,7 @@
 			)
 		)
 		(property "Value" "220R"
-			(at 160.02 38.1 90)
+			(at 163.83 40.64 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7447,7 +7447,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 160.02 44.958 90)
+			(at 163.83 47.498 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7458,7 +7458,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 43.18 0)
+			(at 163.83 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7469,7 +7469,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 160.02 43.18 0)
+			(at 163.83 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7496,7 +7496,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_SPDT")
-		(at 132.08 147.32 0)
+		(at 128.27 152.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7506,7 +7506,7 @@
 		(dnp no)
 		(uuid "bcbc49df-3c69-4f3f-823d-247619a00ea4")
 		(property "Reference" "SW15"
-			(at 132.08 140.97 0)
+			(at 128.27 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7516,7 +7516,7 @@
 			)
 		)
 		(property "Value" "SPDT_ON-ON"
-			(at 132.08 139.7 0)
+			(at 128.27 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7526,7 +7526,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q"
-			(at 132.08 147.32 0)
+			(at 128.27 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7537,7 +7537,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 139.7 0)
+			(at 128.27 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7548,7 +7548,7 @@
 			)
 		)
 		(property "Description" "Switch, single pole double throw"
-			(at 132.08 147.32 0)
+			(at 128.27 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7818,7 +7818,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 160.02 22.86 90)
+		(at 163.83 25.4 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7828,7 +7828,7 @@
 		(dnp no)
 		(uuid "c6704e57-413c-49c0-b83c-08a14d3ef3b8")
 		(property "Reference" "R109"
-			(at 160.02 19.05 90)
+			(at 163.83 21.59 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7838,7 +7838,7 @@
 			)
 		)
 		(property "Value" "220R"
-			(at 160.02 17.78 90)
+			(at 163.83 20.32 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7848,7 +7848,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 160.02 24.638 90)
+			(at 163.83 27.178 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7859,7 +7859,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 22.86 0)
+			(at 163.83 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7870,7 +7870,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 160.02 22.86 0)
+			(at 163.83 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8055,7 +8055,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 160.02 104.14 90)
+		(at 163.83 106.68 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8065,7 +8065,7 @@
 		(dnp no)
 		(uuid "cfb285b8-0ea2-45fb-8d0a-211eebab8d96")
 		(property "Reference" "R113"
-			(at 160.02 101.6 90)
+			(at 163.83 104.14 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8075,7 +8075,7 @@
 			)
 		)
 		(property "Value" "220R"
-			(at 160.02 100.33 90)
+			(at 163.83 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8085,7 +8085,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 160.02 105.918 90)
+			(at 163.83 108.458 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8096,7 +8096,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 104.14 0)
+			(at 163.83 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8107,7 +8107,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 160.02 104.14 0)
+			(at 163.83 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8134,7 +8134,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_SPDT")
-		(at 132.08 127 0)
+		(at 128.27 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8144,7 +8144,7 @@
 		(dnp no)
 		(uuid "d57df215-1bd5-4c5c-9e65-fb02710aed06")
 		(property "Reference" "SW14"
-			(at 132.08 121.92 0)
+			(at 128.27 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8154,7 +8154,7 @@
 			)
 		)
 		(property "Value" "SPDT_ON-ON"
-			(at 132.08 120.65 0)
+			(at 128.27 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8164,7 +8164,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q"
-			(at 132.08 127 0)
+			(at 128.27 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8175,7 +8175,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 119.38 0)
+			(at 128.27 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8186,7 +8186,7 @@
 			)
 		)
 		(property "Description" "Switch, single pole double throw"
-			(at 132.08 127 0)
+			(at 128.27 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8374,7 +8374,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 160.02 30.48 90)
+		(at 163.83 33.02 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8384,7 +8384,7 @@
 		(dnp no)
 		(uuid "e601f896-d26a-4ca5-8941-b6dbec7bdf88")
 		(property "Reference" "R125"
-			(at 160.02 27.94 90)
+			(at 163.83 30.48 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8394,7 +8394,7 @@
 			)
 		)
 		(property "Value" "330R"
-			(at 160.02 26.67 90)
+			(at 163.83 29.21 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8404,7 +8404,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 160.02 32.258 90)
+			(at 163.83 34.798 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8415,7 +8415,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 30.48 0)
+			(at 163.83 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8426,7 +8426,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 160.02 30.48 0)
+			(at 163.83 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8693,7 +8693,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_SPDT")
-		(at 132.08 106.68 0)
+		(at 128.27 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8703,7 +8703,7 @@
 		(dnp no)
 		(uuid "f70e568c-06af-45fd-a9c1-0e772b6d0965")
 		(property "Reference" "SW13"
-			(at 132.08 101.6 0)
+			(at 128.27 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8713,7 +8713,7 @@
 			)
 		)
 		(property "Value" "SPDT_ON-ON"
-			(at 132.08 100.33 0)
+			(at 128.27 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8723,7 +8723,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q"
-			(at 132.08 106.68 0)
+			(at 128.27 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8734,7 +8734,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 99.06 0)
+			(at 128.27 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8745,7 +8745,7 @@
 			)
 		)
 		(property "Description" "Switch, single pole double throw"
-			(at 132.08 106.68 0)
+			(at 128.27 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
