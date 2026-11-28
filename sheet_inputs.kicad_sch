@@ -2475,12 +2475,12 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 87.63 30.48 0)
+		(at 87.63 30.48 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "03b8441e-076e-4865-8076-8c53d0a15548")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -2492,6 +2492,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 	)
@@ -3778,7 +3779,7 @@
 		(dnp no)
 		(uuid "0f1e7713-0949-4940-b040-dd3f0d26e882")
 		(property "Reference" "R117"
-			(at 63.5 27.94 0)
+			(at 63.5 27.94 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8286,7 +8287,7 @@
 		(dnp no)
 		(uuid "df0afbee-ae5f-4a2d-a4d9-5b298055d8e8")
 		(property "Reference" "R101"
-			(at 63.5 19.05 0)
+			(at 63.5 19.05 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8296,7 +8297,7 @@
 			)
 		)
 		(property "Value" "220R"
-			(at 63.5 17.78 0)
+			(at 63.5 17.78 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
