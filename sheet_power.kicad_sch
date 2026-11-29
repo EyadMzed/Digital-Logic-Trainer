@@ -3234,7 +3234,7 @@
 	)
 	(wire
 		(pts
-			(xy 396.24 39.37) (xy 396.24 35.56)
+			(xy 396.24 46.99) (xy 396.24 35.56)
 		)
 		(stroke
 			(width 0)
@@ -3704,7 +3704,7 @@
 	)
 	(wire
 		(pts
-			(xy 375.92 35.56) (xy 375.92 39.37)
+			(xy 375.92 35.56) (xy 375.92 46.99)
 		)
 		(stroke
 			(width 0)
@@ -4663,7 +4663,7 @@
 		(uuid "024bb75f-da5e-45be-803b-f7d50895fc85")
 	)
 	(label "V_NEG_RAW"
-		(at 396.24 39.37 0)
+		(at 396.24 46.99 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4713,7 +4713,7 @@
 		(uuid "b7eab3ab-c4c7-491e-a8dd-cb0bf6c4d133")
 	)
 	(label "V_POS_RAW"
-		(at 375.92 39.37 0)
+		(at 375.92 46.99 90)
 		(effects
 			(font
 				(size 1.27 1.27)
