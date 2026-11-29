@@ -3454,16 +3454,6 @@
 	)
 	(wire
 		(pts
-			(xy 377.19 38.1) (xy 375.92 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "355a7327-49d7-4195-9a55-48d928ba05f1")
-	)
-	(wire
-		(pts
 			(xy 358.14 66.04) (xy 358.14 91.44)
 		)
 		(stroke
@@ -3614,16 +3604,6 @@
 	)
 	(wire
 		(pts
-			(xy 377.19 39.37) (xy 377.19 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "56e2ee3d-6e89-4c93-b6ac-f4fa52ad37e0")
-	)
-	(wire
-		(pts
 			(xy 50.8 60.96) (xy 50.8 95.25)
 		)
 		(stroke
@@ -3724,7 +3704,7 @@
 	)
 	(wire
 		(pts
-			(xy 375.92 38.1) (xy 375.92 35.56)
+			(xy 375.92 35.56) (xy 375.92 39.37)
 		)
 		(stroke
 			(width 0)
@@ -4733,7 +4713,7 @@
 		(uuid "b7eab3ab-c4c7-491e-a8dd-cb0bf6c4d133")
 	)
 	(label "V_POS_RAW"
-		(at 377.19 39.37 0)
+		(at 375.92 39.37 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6191,7 +6171,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 375.92 41.91 0)
+			(at 375.92 29.464 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
