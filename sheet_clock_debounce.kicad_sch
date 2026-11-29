@@ -3452,16 +3452,16 @@
 	)
 	(global_label "VCC_5V"
 		(shape bidirectional)
-		(at 43.18 25.4 90)
+		(at 43.18 25.4 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "d590e470-901b-459a-b113-e89ff78ad01a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 43.18 25.4 0)
+			(at 43.18 25.4 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
