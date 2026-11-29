@@ -3968,7 +3968,7 @@
 	)
 	(wire
 		(pts
-			(xy 335.28 27.94) (xy 335.28 33.02)
+			(xy 335.28 36.83) (xy 335.28 33.02)
 		)
 		(stroke
 			(width 0)
@@ -4698,16 +4698,16 @@
 	)
 	(global_label "VCC_5V"
 		(shape bidirectional)
-		(at 335.28 27.94 90)
+		(at 335.28 36.83 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "3103c12d-5ec3-46a5-98bd-837d606a5d7c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 335.28 27.94 0)
+			(at 335.28 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5302,7 +5302,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 335.28 39.37 0)
+			(at 335.28 27.432 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
