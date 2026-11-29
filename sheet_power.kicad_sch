@@ -3968,7 +3968,7 @@
 	)
 	(wire
 		(pts
-			(xy 335.28 36.83) (xy 335.28 33.02)
+			(xy 313.69 38.1) (xy 313.69 34.29)
 		)
 		(stroke
 			(width 0)
@@ -4268,7 +4268,7 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 33.02) (xy 355.6 38.1)
+			(xy 326.39 34.29) (xy 326.39 39.37)
 		)
 		(stroke
 			(width 0)
@@ -4698,7 +4698,7 @@
 	)
 	(global_label "VCC_5V"
 		(shape bidirectional)
-		(at 335.28 36.83 270)
+		(at 313.69 38.1 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4707,7 +4707,7 @@
 		)
 		(uuid "3103c12d-5ec3-46a5-98bd-837d606a5d7c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 335.28 36.83 0)
+			(at 313.69 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5281,7 +5281,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 335.28 33.02 0)
+		(at 313.69 34.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5291,7 +5291,7 @@
 		(dnp no)
 		(uuid "17f07837-1b12-466e-9fc4-e26077662c5e")
 		(property "Reference" "#FLG01"
-			(at 335.28 35.56 0)
+			(at 313.69 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5302,7 +5302,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 335.28 27.432 0)
+			(at 313.69 28.702 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5312,7 +5312,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 335.28 33.02 0)
+			(at 313.69 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5323,7 +5323,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 335.28 33.02 0)
+			(at 313.69 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5334,7 +5334,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 335.28 33.02 0)
+			(at 313.69 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5514,7 +5514,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 355.6 38.1 0)
+		(at 326.39 39.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5524,7 +5524,7 @@
 		(dnp no)
 		(uuid "2bd6753e-e39d-4bbe-bd32-c136012ac8ea")
 		(property "Reference" "#PWR216"
-			(at 355.6 44.45 0)
+			(at 326.39 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5535,7 +5535,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 355.6 41.91 0)
+			(at 326.39 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5545,7 +5545,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 355.6 38.1 0)
+			(at 326.39 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5556,7 +5556,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 355.6 38.1 0)
+			(at 326.39 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5567,7 +5567,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 355.6 38.1 0)
+			(at 326.39 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7273,7 +7273,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 355.6 33.02 0)
+		(at 326.39 34.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7283,7 +7283,7 @@
 		(dnp no)
 		(uuid "8a1bfe1a-cd6c-4f2b-a22d-31cef4b33a73")
 		(property "Reference" "#FLG02"
-			(at 355.6 29.21 0)
+			(at 326.39 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7294,7 +7294,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 355.6 26.67 0)
+			(at 326.39 28.956 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7304,7 +7304,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 355.6 33.02 0)
+			(at 326.39 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7315,7 +7315,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 355.6 33.02 0)
+			(at 326.39 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7326,7 +7326,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 355.6 33.02 0)
+			(at 326.39 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8229,7 +8229,7 @@
 		(dnp no)
 		(uuid "e0c76ffb-6a7a-4df9-95f9-7a6c76191961")
 		(property "Reference" "J5"
-			(at 342.9 48.26 0)
+			(at 343.662 52.578 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
