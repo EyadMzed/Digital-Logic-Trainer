@@ -2943,8 +2943,8 @@
 		(uuid "a2acc4c2-60c6-4ee5-9c80-3075eb88c26d")
 	)
 	(rectangle
-		(start 17.78 25.4)
-		(end 396.24 121.92)
+		(start 27.94 25.4)
+		(end 406.4 121.92)
 		(stroke
 			(width 0.1524)
 			(type dash)
@@ -3234,7 +3234,7 @@
 	)
 	(wire
 		(pts
-			(xy 396.24 30.48) (xy 396.24 35.56)
+			(xy 396.24 39.37) (xy 396.24 35.56)
 		)
 		(stroke
 			(width 0)
@@ -4663,7 +4663,7 @@
 		(uuid "024bb75f-da5e-45be-803b-f7d50895fc85")
 	)
 	(label "V_NEG_RAW"
-		(at 396.24 30.48 0)
+		(at 396.24 39.37 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6094,7 +6094,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 396.24 41.91 0)
+			(at 396.24 28.956 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
