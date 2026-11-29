@@ -2798,7 +2798,7 @@
 	)
 	(wire
 		(pts
-			(xy 335.28 58.42) (xy 335.28 63.5)
+			(xy 335.28 60.96) (xy 335.28 66.04)
 		)
 		(stroke
 			(width 0)
@@ -3028,7 +3028,7 @@
 	)
 	(wire
 		(pts
-			(xy 335.28 27.94) (xy 335.28 33.02)
+			(xy 335.28 30.48) (xy 335.28 35.56)
 		)
 		(stroke
 			(width 0)
@@ -3474,7 +3474,7 @@
 	)
 	(global_label "VCC_5V"
 		(shape bidirectional)
-		(at 335.28 27.94 90)
+		(at 335.28 30.48 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3483,7 +3483,7 @@
 		)
 		(uuid "febd09b3-ed6e-41ed-95af-496451def5de")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 335.28 27.94 0)
+			(at 335.28 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4281,7 +4281,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74HC14")
-		(at 335.28 45.72 0)
+		(at 335.28 48.26 0)
 		(unit 7)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4291,7 +4291,7 @@
 		(dnp no)
 		(uuid "4d85a986-86cc-4174-b521-e7136c7dfce9")
 		(property "Reference" "U3"
-			(at 326.39 43.18 0)
+			(at 326.39 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4302,7 +4302,7 @@
 			)
 		)
 		(property "Value" "74HC14N"
-			(at 326.39 48.26 0)
+			(at 326.39 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4313,7 +4313,7 @@
 			)
 		)
 		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket"
-			(at 335.28 45.72 0)
+			(at 335.28 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4324,7 +4324,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 335.28 45.72 0)
+			(at 335.28 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4335,7 +4335,7 @@
 			)
 		)
 		(property "Description" "Hex inverter schmitt trigger"
-			(at 335.28 45.72 0)
+			(at 335.28 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6100,7 +6100,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 335.28 63.5 0)
+		(at 335.28 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6110,7 +6110,7 @@
 		(dnp no)
 		(uuid "d11126b7-6353-41c9-98c8-ce31a6339904")
 		(property "Reference" "#PWR405"
-			(at 335.28 69.85 0)
+			(at 335.28 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6121,7 +6121,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 335.28 67.31 0)
+			(at 335.28 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6131,7 +6131,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 335.28 63.5 0)
+			(at 335.28 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6142,7 +6142,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 335.28 63.5 0)
+			(at 335.28 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6153,7 +6153,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 335.28 63.5 0)
+			(at 335.28 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
