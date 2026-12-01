@@ -11,7 +11,7 @@
 		(company "Digital Logic Trainer (Tesca 33510 Clone)")
 	)
 	(lib_symbols
-		(symbol "Connector_Generic:Conn_01x16"
+		(symbol "Connector_Generic:Conn_01x01"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -22,7 +22,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 0 20.32 0)
+				(at 0 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -31,8 +31,8 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x16"
-				(at 0 -22.86 0)
+			(property "Value" "Conn_01x01"
+				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -63,7 +63,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x16, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -96,93 +96,16 @@
 					)
 				)
 			)
-			(symbol "Conn_01x16_1_1"
+			(symbol "Conn_01x01_1_1"
 				(rectangle
-					(start -1.27 19.05)
-					(end 1.27 -21.59)
+					(start -1.27 1.27)
+					(end 1.27 -1.27)
 					(stroke
 						(width 0.254)
 						(type default)
 					)
 					(fill
 						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 17.907)
-					(end 0 17.653)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 15.367)
-					(end 0 15.113)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 12.827)
-					(end 0 12.573)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 10.287)
-					(end 0 10.033)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 7.747)
-					(end 0 7.493)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 5.207)
-					(end 0 4.953)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
 					)
 				)
 				(rectangle
@@ -196,96 +119,8 @@
 						(type none)
 					)
 				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -4.953)
-					(end 0 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -7.493)
-					(end 0 -7.747)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -10.033)
-					(end 0 -10.287)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -12.573)
-					(end 0 -12.827)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -15.113)
-					(end 0 -15.367)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -17.653)
-					(end 0 -17.907)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -20.193)
-					(end 0 -20.447)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
 				(pin passive line
-					(at -5.08 17.78 0)
+					(at -5.08 0 0)
 					(length 3.81)
 					(name "Pin_1"
 						(effects
@@ -295,276 +130,6 @@
 						)
 					)
 					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 15.24 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 12.7 0)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 10.16 0)
-					(length 3.81)
-					(name "Pin_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 7.62 0)
-					(length 3.81)
-					(name "Pin_5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 5.08 0)
-					(length 3.81)
-					(name "Pin_6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 3.81)
-					(name "Pin_7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 3.81)
-					(name "Pin_10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -7.62 0)
-					(length 3.81)
-					(name "Pin_11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -10.16 0)
-					(length 3.81)
-					(name "Pin_12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -12.7 0)
-					(length 3.81)
-					(name "Pin_13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -15.24 0)
-					(length 3.81)
-					(name "Pin_14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -17.78 0)
-					(length 3.81)
-					(name "Pin_15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -20.32 0)
-					(length 3.81)
-					(name "Pin_16"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "16"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1354,7 +919,7 @@
 	)
 	(wire
 		(pts
-			(xy 353.06 132.08) (xy 368.3 132.08)
+			(xy 347.98 149.86) (xy 363.22 149.86)
 		)
 		(stroke
 			(width 0)
@@ -1364,7 +929,7 @@
 	)
 	(wire
 		(pts
-			(xy 353.06 121.92) (xy 368.3 121.92)
+			(xy 347.98 119.38) (xy 363.22 119.38)
 		)
 		(stroke
 			(width 0)
@@ -1704,7 +1269,7 @@
 	)
 	(wire
 		(pts
-			(xy 353.06 116.84) (xy 368.3 116.84)
+			(xy 347.98 104.14) (xy 363.22 104.14)
 		)
 		(stroke
 			(width 0)
@@ -1984,7 +1549,7 @@
 	)
 	(wire
 		(pts
-			(xy 353.06 139.7) (xy 368.3 139.7)
+			(xy 347.98 172.72) (xy 363.22 172.72)
 		)
 		(stroke
 			(width 0)
@@ -2164,7 +1729,7 @@
 	)
 	(wire
 		(pts
-			(xy 353.06 137.16) (xy 368.3 137.16)
+			(xy 347.98 165.1) (xy 363.22 165.1)
 		)
 		(stroke
 			(width 0)
@@ -2294,7 +1859,7 @@
 	)
 	(wire
 		(pts
-			(xy 353.06 119.38) (xy 368.3 119.38)
+			(xy 347.98 111.76) (xy 363.22 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2364,7 +1929,7 @@
 	)
 	(wire
 		(pts
-			(xy 353.06 142.24) (xy 368.3 142.24)
+			(xy 347.98 180.34) (xy 363.22 180.34)
 		)
 		(stroke
 			(width 0)
@@ -2574,7 +2139,7 @@
 	)
 	(wire
 		(pts
-			(xy 353.06 129.54) (xy 368.3 129.54)
+			(xy 347.98 142.24) (xy 363.22 142.24)
 		)
 		(stroke
 			(width 0)
@@ -2764,7 +2329,7 @@
 	)
 	(wire
 		(pts
-			(xy 353.06 114.3) (xy 368.3 114.3)
+			(xy 347.98 96.52) (xy 363.22 96.52)
 		)
 		(stroke
 			(width 0)
@@ -2994,7 +2559,7 @@
 	)
 	(wire
 		(pts
-			(xy 353.06 106.68) (xy 368.3 106.68)
+			(xy 347.98 73.66) (xy 363.22 73.66)
 		)
 		(stroke
 			(width 0)
@@ -3024,7 +2589,7 @@
 	)
 	(wire
 		(pts
-			(xy 353.06 127) (xy 368.3 127)
+			(xy 347.98 134.62) (xy 363.22 134.62)
 		)
 		(stroke
 			(width 0)
@@ -3074,7 +2639,7 @@
 	)
 	(wire
 		(pts
-			(xy 353.06 111.76) (xy 368.3 111.76)
+			(xy 347.98 88.9) (xy 363.22 88.9)
 		)
 		(stroke
 			(width 0)
@@ -3144,7 +2709,7 @@
 	)
 	(wire
 		(pts
-			(xy 353.06 104.14) (xy 368.3 104.14)
+			(xy 347.98 66.04) (xy 363.22 66.04)
 		)
 		(stroke
 			(width 0)
@@ -3214,7 +2779,7 @@
 	)
 	(wire
 		(pts
-			(xy 353.06 109.22) (xy 368.3 109.22)
+			(xy 347.98 81.28) (xy 363.22 81.28)
 		)
 		(stroke
 			(width 0)
@@ -3254,7 +2819,7 @@
 	)
 	(wire
 		(pts
-			(xy 353.06 124.46) (xy 368.3 124.46)
+			(xy 347.98 127) (xy 363.22 127)
 		)
 		(stroke
 			(width 0)
@@ -3274,7 +2839,7 @@
 	)
 	(wire
 		(pts
-			(xy 353.06 134.62) (xy 368.3 134.62)
+			(xy 347.98 157.48) (xy 363.22 157.48)
 		)
 		(stroke
 			(width 0)
@@ -3463,7 +3028,7 @@
 		(uuid "33cf28d1-5f08-43ff-b036-b0af1d143b68")
 	)
 	(label "IN_8"
-		(at 353.06 124.46 0)
+		(at 347.98 127 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3483,7 +3048,7 @@
 		(uuid "41508012-03cf-4ba5-ab3d-2a5207e75878")
 	)
 	(label "IN_14"
-		(at 353.06 139.7 0)
+		(at 347.98 172.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3533,7 +3098,7 @@
 		(uuid "5affee71-87c4-4ae5-a991-40bd0f45aede")
 	)
 	(label "IN_5"
-		(at 353.06 116.84 0)
+		(at 347.98 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3543,7 +3108,7 @@
 		(uuid "622290a0-bd50-442d-bdf0-801509d221d8")
 	)
 	(label "IN_2"
-		(at 353.06 109.22 0)
+		(at 347.98 81.28 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3553,7 +3118,7 @@
 		(uuid "6e679f7c-414e-4083-9772-0941e4e7416f")
 	)
 	(label "IN_10"
-		(at 353.06 129.54 0)
+		(at 347.98 142.24 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3563,7 +3128,7 @@
 		(uuid "74bad320-5491-4596-84ca-583e82ddc460")
 	)
 	(label "IN_7"
-		(at 353.06 121.92 0)
+		(at 347.98 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3583,7 +3148,7 @@
 		(uuid "7c03d694-2dba-427e-86f9-a288c01232f0")
 	)
 	(label "IN_3"
-		(at 353.06 111.76 0)
+		(at 347.98 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3603,7 +3168,7 @@
 		(uuid "8ece3d50-457e-4e0d-819e-0d9714e14aff")
 	)
 	(label "IN_12"
-		(at 353.06 134.62 0)
+		(at 347.98 157.48 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3613,7 +3178,7 @@
 		(uuid "9672fdf9-13f4-4ae3-85fa-a53c317dff75")
 	)
 	(label "IN_9"
-		(at 353.06 127 0)
+		(at 347.98 134.62 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3633,7 +3198,7 @@
 		(uuid "a8c086cc-3d34-4709-90b7-9e01b68f35b2")
 	)
 	(label "IN_6"
-		(at 353.06 119.38 0)
+		(at 347.98 111.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3663,7 +3228,7 @@
 		(uuid "ba49ebb2-e38e-41cd-bde4-f8a85ec4f659")
 	)
 	(label "IN_4"
-		(at 353.06 114.3 0)
+		(at 347.98 96.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3673,7 +3238,7 @@
 		(uuid "c44bc707-bd61-46c8-898d-c79205e834cc")
 	)
 	(label "IN_13"
-		(at 353.06 137.16 0)
+		(at 347.98 165.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3683,7 +3248,7 @@
 		(uuid "ce210c81-7a63-42ea-adf2-ada29695199c")
 	)
 	(label "IN_1"
-		(at 353.06 106.68 0)
+		(at 347.98 73.66 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3693,7 +3258,7 @@
 		(uuid "d2529a03-bd24-4f9e-9974-76d8bbbbb2bd")
 	)
 	(label "IN_11"
-		(at 353.06 132.08 0)
+		(at 347.98 149.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3723,7 +3288,7 @@
 		(uuid "f2902ef9-702f-4196-9b81-e08198c95868")
 	)
 	(label "IN_15"
-		(at 353.06 142.24 0)
+		(at 347.98 180.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3733,7 +3298,7 @@
 		(uuid "f904eb61-37ac-49eb-84cc-31aedb70cffd")
 	)
 	(label "IN_0"
-		(at 353.06 104.14 0)
+		(at 347.98 66.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4105,7 +3670,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "01396744-52e0-437e-8000-2b88c758037a")
-		(property "Reference" "#PWR324"
+		(property "Reference" "#PWR044"
 			(at 257.81 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -4165,7 +3730,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "#PWR324")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -4182,7 +3747,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "01e29ee8-1fa1-44eb-b989-71c4b1f141fd")
-		(property "Reference" "#PWR315"
+		(property "Reference" "#PWR024"
 			(at 33.02 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -4242,7 +3807,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "#PWR315")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -4259,7 +3824,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "03ef5f5f-a813-46ee-a4f6-860d84cb2719")
-		(property "Reference" "#PWR303"
+		(property "Reference" "#PWR018"
 			(at 33.02 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -4319,7 +3884,85 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "#PWR303")
+					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 368.3 81.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0d183b79-45a4-4f83-a813-ab3879312f07")
+		(property "Reference" "BP7"
+			(at 372.11 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BP_+5V_RED"
+			(at 372.11 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector:Banana_Jack_1Pin"
+			(at 368.3 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 368.3 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 368.3 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2443179e-070d-4ec1-aa29-ec771d2fc8b2")
+		)
+		(instances
+			(project "Digital_Logic_Trainer_33510"
+				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
+					(reference "BP7")
 					(unit 1)
 				)
 			)
@@ -4336,7 +3979,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0e93507e-cfc1-45db-abc2-6812029c0b52")
-		(property "Reference" "#PWR316"
+		(property "Reference" "#PWR032"
 			(at 100.33 255.27 0)
 			(hide yes)
 			(show_name no)
@@ -4396,7 +4039,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "#PWR316")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -4413,7 +4056,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "11adfcb9-7f53-492c-8cc3-7846bb3b95b6")
-		(property "Reference" "D104"
+		(property "Reference" "D9"
 			(at 91.44 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4475,7 +4118,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "D104")
+					(reference "D9")
 					(unit 1)
 				)
 			)
@@ -4513,7 +4156,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q"
+		(property "Footprint" "Button_Switch_THT:SW_CK_JS202011CQN_DPDT_Straight"
 			(at 200.66 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -4575,7 +4218,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "138d8fcc-6424-4bc7-949b-e010024ffd8b")
-		(property "Reference" "R108"
+		(property "Reference" "R18"
 			(at 71.12 227.99 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4595,7 +4238,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 71.12 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -4637,7 +4280,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "R108")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -4654,7 +4297,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "142a2c70-d35b-4c6c-851d-17aefed89c6d")
-		(property "Reference" "R123"
+		(property "Reference" "R17"
 			(at 71.12 211.48 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4674,7 +4317,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 71.12 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -4716,7 +4359,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "R123")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -4733,7 +4376,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "14d46ff5-7c7b-413a-8775-d799d8e147a6")
-		(property "Reference" "R107"
+		(property "Reference" "R16"
 			(at 71.12 198.78 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4753,7 +4396,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 71.12 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -4795,7 +4438,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "R107")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -4812,7 +4455,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "14d6ad54-d3f4-4519-831c-537585d96ce5")
-		(property "Reference" "R126"
+		(property "Reference" "R23"
 			(at 228.6 65.43 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4832,7 +4475,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 228.6 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -4874,7 +4517,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "R126")
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -4891,7 +4534,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "14fae658-105f-4b6e-b280-99be611261e6")
-		(property "Reference" "R104"
+		(property "Reference" "R10"
 			(at 71.12 111.15 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4911,7 +4554,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 71.12 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -4953,7 +4596,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "R104")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -4991,7 +4634,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q"
+		(property "Footprint" "Button_Switch_THT:SW_CK_JS202011CQN_DPDT_Straight"
 			(at 200.66 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -5043,6 +4686,84 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 368.3 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1768d478-d65d-4668-8c63-07982835eaac")
+		(property "Reference" "BP9"
+			(at 372.11 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BP_+5V_RED"
+			(at 372.11 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector:Banana_Jack_1Pin"
+			(at 368.3 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 368.3 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 368.3 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "113fa8b3-1ad6-4d14-b5ee-223e35491d26")
+		)
+		(instances
+			(project "Digital_Logic_Trainer_33510"
+				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
+					(reference "BP9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:LED")
 		(at 91.44 243.84 180)
 		(unit 1)
@@ -5053,7 +4774,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1831f4f9-9a3b-4125-86c6-996ac89aedd8")
-		(property "Reference" "D108"
+		(property "Reference" "D13"
 			(at 91.44 240.03 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5115,7 +4836,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "D108")
+					(reference "D13")
 					(unit 1)
 				)
 			)
@@ -5132,7 +4853,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1924415c-cbb7-4557-88ea-1e4791328b1e")
-		(property "Reference" "#PWR331"
+		(property "Reference" "#PWR040"
 			(at 190.5 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -5192,7 +4913,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "#PWR331")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -5209,7 +4930,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1bda0b63-137a-4f9c-8779-4b98dd0d8416")
-		(property "Reference" "R101"
+		(property "Reference" "R4"
 			(at 71.12 23.52 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5229,7 +4950,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 71.12 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -5271,7 +4992,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "R101")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -5288,7 +5009,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1e590c43-5a3c-4ea6-a5ba-0bd956e81f5a")
-		(property "Reference" "R122"
+		(property "Reference" "R15"
 			(at 71.12 182.27 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5308,7 +5029,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 71.12 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -5350,7 +5071,163 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "R122")
+					(reference "R15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 368.3 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1f62b26a-e595-4da0-bbe4-bf286dd31fd6")
+		(property "Reference" "BP12"
+			(at 372.11 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BP_+5V_RED"
+			(at 372.11 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector:Banana_Jack_1Pin"
+			(at 368.3 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 368.3 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 368.3 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4f54193e-f18e-4b44-889f-832958b502a8")
+		)
+		(instances
+			(project "Digital_Logic_Trainer_33510"
+				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
+					(reference "BP12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 368.3 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1fc91c30-591e-40c6-af14-957433a2a4d1")
+		(property "Reference" "BP6"
+			(at 372.11 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BP_+5V_RED"
+			(at 372.11 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector:Banana_Jack_1Pin"
+			(at 368.3 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 368.3 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 368.3 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "29724cab-1785-4874-b27f-60e2bc7ceade")
+		)
+		(instances
+			(project "Digital_Logic_Trainer_33510"
+				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
+					(reference "BP6")
 					(unit 1)
 				)
 			)
@@ -5367,7 +5244,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "20ecbe11-cc9e-4cb9-9b90-bcd2b454cbfe")
-		(property "Reference" "#PWR308"
+		(property "Reference" "#PWR028"
 			(at 100.33 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -5427,7 +5304,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "#PWR308")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -5444,7 +5321,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "263d9ee4-6ddd-48c5-9f54-353e6d238881")
-		(property "Reference" "D112"
+		(property "Reference" "D17"
 			(at 248.92 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5506,7 +5383,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "D112")
+					(reference "D17")
 					(unit 1)
 				)
 			)
@@ -5523,7 +5400,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2881249b-2af8-498a-a12f-88280f60c04b")
-		(property "Reference" "R120"
+		(property "Reference" "R11"
 			(at 71.12 123.85 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5543,7 +5420,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 71.12 127 0)
 			(hide yes)
 			(show_name no)
@@ -5585,7 +5462,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "R120")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -5602,7 +5479,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "29a7baca-3f54-4c3b-ad41-7aeb0fe42c8b")
-		(property "Reference" "D109"
+		(property "Reference" "D14"
 			(at 248.92 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5664,7 +5541,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "D109")
+					(reference "D14")
 					(unit 1)
 				)
 			)
@@ -5702,7 +5579,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q"
+		(property "Footprint" "Button_Switch_THT:SW_CK_JS202011CQN_DPDT_Straight"
 			(at 43.18 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -5764,7 +5641,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2ad52a3c-7b94-487c-9069-c98b6b814730")
-		(property "Reference" "#PWR320"
+		(property "Reference" "#PWR042"
 			(at 257.81 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -5824,7 +5701,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "#PWR320")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -5841,7 +5718,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2c9de8db-5de2-48f7-8ac4-503ab6ee4df1")
-		(property "Reference" "R115"
+		(property "Reference" "R32"
 			(at 228.6 198.78 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5861,7 +5738,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 228.6 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -5903,7 +5780,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "R115")
+					(reference "R32")
 					(unit 1)
 				)
 			)
@@ -5941,7 +5818,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q"
+		(property "Footprint" "Button_Switch_THT:SW_CK_JS202011CQN_DPDT_Straight"
 			(at 200.66 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -5993,127 +5870,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x16")
-		(at 373.38 121.92 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "305b7831-e74f-4514-92d0-000f1c06380e")
-		(property "Reference" "J_IN"
-			(at 373.38 97.79 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LOGIC_IN_0-15"
-			(at 373.38 148.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x16_P2.54mm_Vertical"
-			(at 373.38 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 373.38 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x16, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 373.38 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a7b4df1f-7bc8-4208-8865-1e7786db1c82")
-		)
-		(pin "2"
-			(uuid "52cbdd02-5533-4681-a4d8-8da6ace10895")
-		)
-		(pin "3"
-			(uuid "1d4989e9-55dc-4468-bf05-5b64d50b24ae")
-		)
-		(pin "4"
-			(uuid "dc09abc9-803c-49b5-a713-b82a2b20b030")
-		)
-		(pin "5"
-			(uuid "4ec6aefd-547c-42be-9d87-f41e14f7a501")
-		)
-		(pin "6"
-			(uuid "b346eda4-9329-4468-84bf-1e81a626aeb8")
-		)
-		(pin "7"
-			(uuid "cf89676e-66fe-44d0-aac0-12aa9a2e8fde")
-		)
-		(pin "8"
-			(uuid "6304a4e7-2c79-4a03-b3c5-f5901c602bc6")
-		)
-		(pin "9"
-			(uuid "efb67eeb-6107-4667-8088-982f7298622e")
-		)
-		(pin "10"
-			(uuid "487e1ddf-ab87-473c-85c6-718046c35056")
-		)
-		(pin "11"
-			(uuid "bc6a193b-e6fa-4fe3-8ced-c1cd2defc1f5")
-		)
-		(pin "12"
-			(uuid "3004c3c8-7a26-423f-ad09-7b724deed928")
-		)
-		(pin "13"
-			(uuid "62268d28-5ca8-4cb7-b473-a9a1bc2489ae")
-		)
-		(pin "14"
-			(uuid "1757ce27-9d39-42bf-8fe1-6a6eead9a74d")
-		)
-		(pin "15"
-			(uuid "e264b65e-6cb4-465b-bee7-131d9651f2eb")
-		)
-		(pin "16"
-			(uuid "09850e51-f097-4995-a45c-e4455a0464a0")
-		)
-		(instances
-			(project "Digital_Logic_Trainer_33510"
-				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "J_IN")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 257.81 44.45 0)
 		(unit 1)
@@ -6124,7 +5880,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3122fa25-f0e8-4c29-af99-c59e2e0b3b00")
-		(property "Reference" "#PWR318"
+		(property "Reference" "#PWR041"
 			(at 257.81 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -6184,7 +5940,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "#PWR318")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -6222,7 +5978,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q"
+		(property "Footprint" "Button_Switch_THT:SW_CK_JS202011CQN_DPDT_Straight"
 			(at 200.66 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -6284,7 +6040,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "357118d5-8d45-4409-933f-f31c7bc13a9e")
-		(property "Reference" "R111"
+		(property "Reference" "R24"
 			(at 228.6 81.94 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6304,7 +6060,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 228.6 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -6346,7 +6102,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "R111")
+					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -6363,7 +6119,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "35b171df-82e9-47c8-bdb4-9f1453379cd3")
-		(property "Reference" "D111"
+		(property "Reference" "D16"
 			(at 248.92 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6425,7 +6181,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "D111")
+					(reference "D16")
 					(unit 1)
 				)
 			)
@@ -6442,7 +6198,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "362ee4f3-f744-42f5-85b1-0af5da9182ce")
-		(property "Reference" "#PWR302"
+		(property "Reference" "#PWR025"
 			(at 100.33 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -6502,7 +6258,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "#PWR302")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -6519,7 +6275,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3855baad-273d-4233-8c9f-378f29bb6054")
-		(property "Reference" "D106"
+		(property "Reference" "D11"
 			(at 91.44 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6581,7 +6337,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "D106")
+					(reference "D11")
 					(unit 1)
 				)
 			)
@@ -6598,7 +6354,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3a902b29-c414-4733-856b-a917ebc13fd4")
-		(property "Reference" "D107"
+		(property "Reference" "D12"
 			(at 91.44 210.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6660,7 +6416,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "D107")
+					(reference "D12")
 					(unit 1)
 				)
 			)
@@ -6677,7 +6433,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3d0dd54a-a901-4729-9343-76b403a4a1dd")
-		(property "Reference" "R127"
+		(property "Reference" "R25"
 			(at 228.6 94.64 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6697,7 +6453,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 228.6 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -6739,7 +6495,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "R127")
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -6777,7 +6533,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q"
+		(property "Footprint" "Button_Switch_THT:SW_CK_JS202011CQN_DPDT_Straight"
 			(at 43.18 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -6839,7 +6595,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3ee7a5ec-4a73-4fb0-93a4-69d9dbcfb508")
-		(property "Reference" "#PWR305"
+		(property "Reference" "#PWR019"
 			(at 33.02 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -6899,7 +6655,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "#PWR305")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -6937,7 +6693,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q"
+		(property "Footprint" "Button_Switch_THT:SW_CK_JS202011CQN_DPDT_Straight"
 			(at 43.18 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -6999,7 +6755,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "44858d7f-2d68-45aa-9c9f-80f27a34ed96")
-		(property "Reference" "#PWR332"
+		(property "Reference" "#PWR048"
 			(at 257.81 255.27 0)
 			(hide yes)
 			(show_name no)
@@ -7059,7 +6815,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "#PWR332")
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -7076,7 +6832,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "482dade5-419b-4e31-b6a4-00278a206355")
-		(property "Reference" "D114"
+		(property "Reference" "D19"
 			(at 248.92 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7138,7 +6894,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "D114")
+					(reference "D19")
 					(unit 1)
 				)
 			)
@@ -7155,7 +6911,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "49607312-569c-4be7-ac97-75e3593104b3")
-		(property "Reference" "#PWR310"
+		(property "Reference" "#PWR029"
 			(at 100.33 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -7215,7 +6971,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "#PWR310")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -7232,7 +6988,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4bfd9ae3-ad39-4e27-aa0f-88a405dff2dc")
-		(property "Reference" "#PWR326"
+		(property "Reference" "#PWR045"
 			(at 257.81 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -7292,7 +7048,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "#PWR326")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -7309,7 +7065,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4f57fb0b-d1dd-41dc-9897-f43e0be00aab")
-		(property "Reference" "#PWR307"
+		(property "Reference" "#PWR020"
 			(at 33.02 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -7369,7 +7125,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "#PWR307")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -7386,7 +7142,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "52d7fccd-b44f-4462-adc5-a54301030d4e")
-		(property "Reference" "R114"
+		(property "Reference" "R30"
 			(at 228.6 169.57 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7406,7 +7162,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 228.6 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -7448,7 +7204,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "R114")
+					(reference "R30")
 					(unit 1)
 				)
 			)
@@ -7465,7 +7221,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "55a57b88-ef0c-4113-a3c9-83b660960b1c")
-		(property "Reference" "D110"
+		(property "Reference" "D15"
 			(at 248.92 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7527,7 +7283,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "D110")
+					(reference "D15")
 					(unit 1)
 				)
 			)
@@ -7544,7 +7300,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "56d6d9d8-483d-4765-9e8c-66115b4752f2")
-		(property "Reference" "#PWR301"
+		(property "Reference" "#PWR017"
 			(at 33.02 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -7604,7 +7360,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "#PWR301")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -7621,7 +7377,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "573203ce-b6e7-42c3-bbaa-3dcebfc58169")
-		(property "Reference" "#PWR304"
+		(property "Reference" "#PWR026"
 			(at 100.33 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -7681,7 +7437,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "#PWR304")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -7698,7 +7454,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "57823a1e-442a-4734-8dea-ceafe701bccf")
-		(property "Reference" "#PWR327"
+		(property "Reference" "#PWR038"
 			(at 190.5 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -7758,7 +7514,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "#PWR327")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -7775,7 +7531,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5ab52b1d-37ba-4fee-b2c3-defde158b346")
-		(property "Reference" "D105"
+		(property "Reference" "D10"
 			(at 91.44 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7837,7 +7593,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "D105")
+					(reference "D10")
 					(unit 1)
 				)
 			)
@@ -7854,7 +7610,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5b26e843-3c16-45c0-81cc-d12281b8446e")
-		(property "Reference" "R113"
+		(property "Reference" "R28"
 			(at 228.6 140.36 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7874,7 +7630,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 228.6 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -7916,7 +7672,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "R113")
+					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -7933,7 +7689,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5d3e62a2-2293-47a9-9183-fad466bc0715")
-		(property "Reference" "R110"
+		(property "Reference" "R22"
 			(at 228.6 52.73 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7953,7 +7709,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 228.6 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -7995,7 +7751,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "R110")
+					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -8012,7 +7768,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "646cd442-e3b3-4402-9f48-fc8537314879")
-		(property "Reference" "R105"
+		(property "Reference" "R12"
 			(at 71.12 140.36 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8032,7 +7788,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 71.12 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -8074,7 +7830,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "R105")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -8091,7 +7847,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "67b0b464-fafa-45e1-b4c6-c8971598c377")
-		(property "Reference" "R121"
+		(property "Reference" "R13"
 			(at 71.12 153.06 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8111,7 +7867,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 71.12 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -8153,7 +7909,85 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "R121")
+					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 368.3 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6b2f2134-711a-4402-b9b8-1b7672963541")
+		(property "Reference" "BP10"
+			(at 372.11 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BP_+5V_RED"
+			(at 372.11 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector:Banana_Jack_1Pin"
+			(at 368.3 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 368.3 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 368.3 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "746751df-c40b-4edd-8bc8-3728779a74b5")
+		)
+		(instances
+			(project "Digital_Logic_Trainer_33510"
+				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
+					(reference "BP10")
 					(unit 1)
 				)
 			)
@@ -8170,7 +8004,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6c7d1651-e56d-40c8-b12f-ee6724adf8ba")
-		(property "Reference" "#PWR313"
+		(property "Reference" "#PWR023"
 			(at 33.02 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -8230,7 +8064,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "#PWR313")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -8247,7 +8081,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6e7d9864-749a-4061-af29-9bb99119b5f3")
-		(property "Reference" "R117"
+		(property "Reference" "R5"
 			(at 71.12 36.22 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8267,7 +8101,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 71.12 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -8309,7 +8143,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "R117")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -8326,7 +8160,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6ee0d876-8eb7-4314-9c6a-4a9089b9797b")
-		(property "Reference" "R124"
+		(property "Reference" "R19"
 			(at 71.12 240.69 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8346,7 +8180,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 71.12 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -8388,7 +8222,85 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "R124")
+					(reference "R19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 368.3 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6f08e41d-bc19-41dc-b518-b5ce5a6ffe73")
+		(property "Reference" "BP8"
+			(at 372.11 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BP_+5V_RED"
+			(at 372.11 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector:Banana_Jack_1Pin"
+			(at 368.3 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 368.3 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 368.3 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ab413223-f812-4949-8f55-fafd126572c0")
+		)
+		(instances
+			(project "Digital_Logic_Trainer_33510"
+				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
+					(reference "BP8")
 					(unit 1)
 				)
 			)
@@ -8405,7 +8317,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "71bd01cf-2491-4369-ada2-ec2e6de19d48")
-		(property "Reference" "#PWR325"
+		(property "Reference" "#PWR037"
 			(at 190.5 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -8465,7 +8377,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "#PWR325")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -8482,7 +8394,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7316192b-6737-4f46-a5a6-51dc42096056")
-		(property "Reference" "#PWR329"
+		(property "Reference" "#PWR039"
 			(at 190.5 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -8542,7 +8454,85 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "#PWR329")
+					(reference "#PWR039")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 368.3 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "77d0383a-d3e6-45ba-98e2-cb8dd95e2e61")
+		(property "Reference" "BP11"
+			(at 372.11 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BP_+5V_RED"
+			(at 372.11 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector:Banana_Jack_1Pin"
+			(at 368.3 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 368.3 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 368.3 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "08688e3a-879c-4363-aab0-81342c911d89")
+		)
+		(instances
+			(project "Digital_Logic_Trainer_33510"
+				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
+					(reference "BP11")
 					(unit 1)
 				)
 			)
@@ -8559,7 +8549,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "79bfc89d-8e1e-4ec0-a68a-a2269748e50d")
-		(property "Reference" "#PWR314"
+		(property "Reference" "#PWR031"
 			(at 100.33 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -8619,7 +8609,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "#PWR314")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -8636,7 +8626,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7a9b238f-6cc7-4120-bda2-27643575a86e")
-		(property "Reference" "R112"
+		(property "Reference" "R26"
 			(at 228.6 111.15 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8656,7 +8646,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 228.6 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -8698,7 +8688,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "R112")
+					(reference "R26")
 					(unit 1)
 				)
 			)
@@ -8715,7 +8705,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7bbe3659-7b0d-4ac8-b289-5a938b6a8588")
-		(property "Reference" "#PWR322"
+		(property "Reference" "#PWR043"
 			(at 257.81 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -8775,7 +8765,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "#PWR322")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -8792,7 +8782,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7cdb606d-e4bf-4ed8-a540-c8c6034480b1")
-		(property "Reference" "#PWR330"
+		(property "Reference" "#PWR047"
 			(at 257.81 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -8852,7 +8842,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "#PWR330")
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -8869,7 +8859,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7f090ec5-2db8-44a6-96e9-c15092b9bb64")
-		(property "Reference" "R119"
+		(property "Reference" "R9"
 			(at 71.12 94.64 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8889,7 +8879,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 71.12 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -8931,7 +8921,85 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "R119")
+					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 368.3 149.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7f350357-7ee5-4f09-bc41-ced5032ff518")
+		(property "Reference" "BP16"
+			(at 372.11 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BP_+5V_RED"
+			(at 372.11 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector:Banana_Jack_1Pin"
+			(at 368.3 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 368.3 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 368.3 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a43dcec7-cc76-4257-a4e6-a6684e1736e0")
+		)
+		(instances
+			(project "Digital_Logic_Trainer_33510"
+				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
+					(reference "BP16")
 					(unit 1)
 				)
 			)
@@ -8948,7 +9016,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8060cb52-562a-4fc1-bdbc-b0445aedec7e")
-		(property "Reference" "R132"
+		(property "Reference" "R35"
 			(at 228.6 240.69 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8968,7 +9036,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 228.6 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -9010,7 +9078,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "R132")
+					(reference "R35")
 					(unit 1)
 				)
 			)
@@ -9027,7 +9095,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "80d163df-49ba-414a-86e4-ed8333b2e7fb")
-		(property "Reference" "#PWR319"
+		(property "Reference" "#PWR034"
 			(at 190.5 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -9087,7 +9155,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "#PWR319")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -9104,7 +9172,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "80d7a34d-c7dd-43ac-8d13-857da04ee63d")
-		(property "Reference" "D113"
+		(property "Reference" "D18"
 			(at 248.92 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9166,7 +9234,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "D113")
+					(reference "D18")
 					(unit 1)
 				)
 			)
@@ -9183,7 +9251,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "848b54e6-5893-467d-98cc-8606dc3418d2")
-		(property "Reference" "#PWR312"
+		(property "Reference" "#PWR030"
 			(at 100.33 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -9243,7 +9311,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "#PWR312")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -9260,7 +9328,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "86527aa4-b728-4ecc-ab4e-fe722512de5b")
-		(property "Reference" "R130"
+		(property "Reference" "R31"
 			(at 228.6 182.27 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9280,7 +9348,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 228.6 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -9322,7 +9390,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "R130")
+					(reference "R31")
 					(unit 1)
 				)
 			)
@@ -9339,7 +9407,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "86fbadaf-a8ee-4060-9c77-9861ab45e511")
-		(property "Reference" "D102"
+		(property "Reference" "D7"
 			(at 91.44 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9401,7 +9469,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "D102")
+					(reference "D7")
 					(unit 1)
 				)
 			)
@@ -9418,7 +9486,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8741b953-76b5-4fd0-8c8e-7f4cf1b5803e")
-		(property "Reference" "#PWR306"
+		(property "Reference" "#PWR027"
 			(at 100.33 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -9478,7 +9546,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "#PWR306")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -9516,7 +9584,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q"
+		(property "Footprint" "Button_Switch_THT:SW_CK_JS202011CQN_DPDT_Straight"
 			(at 200.66 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -9578,7 +9646,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8fa125df-8f8c-4ffa-a1f0-43e2a82980c2")
-		(property "Reference" "#PWR317"
+		(property "Reference" "#PWR033"
 			(at 190.5 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -9638,7 +9706,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "#PWR317")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -9676,7 +9744,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q"
+		(property "Footprint" "Button_Switch_THT:SW_CK_JS202011CQN_DPDT_Straight"
 			(at 200.66 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -9728,6 +9796,84 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 368.3 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "92994d5a-fc53-49a6-8d91-a03ed7836676")
+		(property "Reference" "BP18"
+			(at 372.11 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BP_+5V_RED"
+			(at 372.11 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector:Banana_Jack_1Pin"
+			(at 368.3 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 368.3 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 368.3 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "568916c8-5f70-40a4-b0e6-cf7d704084cd")
+		)
+		(instances
+			(project "Digital_Logic_Trainer_33510"
+				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
+					(reference "BP18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 190.5 128.27 0)
 		(unit 1)
@@ -9738,7 +9884,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "940e2f4a-50f6-4c4b-b4b4-ca9120a15451")
-		(property "Reference" "#PWR323"
+		(property "Reference" "#PWR036"
 			(at 190.5 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -9798,7 +9944,85 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "#PWR323")
+					(reference "#PWR036")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 368.3 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9b6fba2c-a6cf-4b6c-8b60-0b5144767ecb")
+		(property "Reference" "BP19"
+			(at 372.11 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BP_+5V_RED"
+			(at 372.11 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector:Banana_Jack_1Pin"
+			(at 368.3 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 368.3 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 368.3 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cfca74bd-c30a-4406-8dda-d9a4c982486e")
+		)
+		(instances
+			(project "Digital_Logic_Trainer_33510"
+				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
+					(reference "BP19")
 					(unit 1)
 				)
 			)
@@ -9815,7 +10039,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9d033c43-ac32-4aca-b30a-e7a35e916c19")
-		(property "Reference" "R109"
+		(property "Reference" "R20"
 			(at 228.6 23.52 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9835,7 +10059,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 228.6 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -9877,7 +10101,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "R109")
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -9894,7 +10118,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9e48cae4-cd02-48ae-af5d-ca31e1d4ab67")
-		(property "Reference" "D101"
+		(property "Reference" "D6"
 			(at 91.44 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9956,7 +10180,85 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "D101")
+					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 368.3 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9e9b8ff7-7471-4081-b568-91a00e0ea6e3")
+		(property "Reference" "BP13"
+			(at 372.11 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BP_+5V_RED"
+			(at 372.11 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector:Banana_Jack_1Pin"
+			(at 368.3 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 368.3 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 368.3 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "420943e6-449f-4e03-be55-65ca710abdeb")
+		)
+		(instances
+			(project "Digital_Logic_Trainer_33510"
+				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
+					(reference "BP13")
 					(unit 1)
 				)
 			)
@@ -9973,7 +10275,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9fe4eae9-1af2-42ab-a8b5-1470d2e57d7a")
-		(property "Reference" "R116"
+		(property "Reference" "R34"
 			(at 228.6 227.99 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9993,7 +10295,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 228.6 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -10035,7 +10337,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "R116")
+					(reference "R34")
 					(unit 1)
 				)
 			)
@@ -10052,7 +10354,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a3588563-2e29-44a9-8af6-bcf1fa8aa887")
-		(property "Reference" "R131"
+		(property "Reference" "R33"
 			(at 228.6 211.48 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10072,7 +10374,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 228.6 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -10114,7 +10416,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "R131")
+					(reference "R33")
 					(unit 1)
 				)
 			)
@@ -10131,7 +10433,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a38debbc-93bd-48fb-9aae-06a312277ee5")
-		(property "Reference" "D115"
+		(property "Reference" "D20"
 			(at 248.92 210.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10193,7 +10495,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "D115")
+					(reference "D20")
 					(unit 1)
 				)
 			)
@@ -10210,7 +10512,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a3937cf1-0be3-4ef8-9215-11051a291c29")
-		(property "Reference" "R103"
+		(property "Reference" "R8"
 			(at 71.12 81.94 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10230,7 +10532,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 71.12 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -10272,7 +10574,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "R103")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -10310,7 +10612,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q"
+		(property "Footprint" "Button_Switch_THT:SW_CK_JS202011CQN_DPDT_Straight"
 			(at 200.66 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -10372,7 +10674,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a9c2f166-9900-4709-9cb0-f798d7135bd2")
-		(property "Reference" "R102"
+		(property "Reference" "R6"
 			(at 71.12 52.73 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10392,7 +10694,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 71.12 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -10434,7 +10736,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "R102")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -10451,7 +10753,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aa744f91-2070-4706-970b-89d76aa9e426")
-		(property "Reference" "R106"
+		(property "Reference" "R14"
 			(at 71.12 169.57 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10471,7 +10773,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 71.12 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -10513,7 +10815,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "R106")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -10551,7 +10853,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q"
+		(property "Footprint" "Button_Switch_THT:SW_CK_JS202011CQN_DPDT_Straight"
 			(at 43.18 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -10613,7 +10915,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c68565ee-815e-494e-8c48-0dbe4e08a236")
-		(property "Reference" "#PWR309"
+		(property "Reference" "#PWR021"
 			(at 33.02 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -10673,7 +10975,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "#PWR309")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -10690,7 +10992,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cab2a14d-1209-4ebd-8d76-86a4f3aac2e4")
-		(property "Reference" "#PWR321"
+		(property "Reference" "#PWR035"
 			(at 190.5 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -10750,7 +11052,163 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "#PWR321")
+					(reference "#PWR035")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 368.3 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cd957d88-f922-4eaa-b088-a77e173f6cbd")
+		(property "Reference" "BP17"
+			(at 372.11 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BP_+5V_RED"
+			(at 372.11 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector:Banana_Jack_1Pin"
+			(at 368.3 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 368.3 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 368.3 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aa3f40b8-a7c3-4be5-91ef-5babdfa9f4a7")
+		)
+		(instances
+			(project "Digital_Logic_Trainer_33510"
+				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
+					(reference "BP17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 368.3 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d080ca2c-573f-4059-b94f-976e8e683dc7")
+		(property "Reference" "BP20"
+			(at 372.11 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BP_+5V_RED"
+			(at 372.11 182.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector:Banana_Jack_1Pin"
+			(at 368.3 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 368.3 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 368.3 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6e2463c9-f208-430b-8ea6-b13134169c60")
+		)
+		(instances
+			(project "Digital_Logic_Trainer_33510"
+				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
+					(reference "BP20")
 					(unit 1)
 				)
 			)
@@ -10788,7 +11246,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q"
+		(property "Footprint" "Button_Switch_THT:SW_CK_JS202011CQN_DPDT_Straight"
 			(at 43.18 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -10850,7 +11308,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d60c76e5-f5b0-4ddc-b2e9-71773cb55197")
-		(property "Reference" "R125"
+		(property "Reference" "R21"
 			(at 228.6 36.22 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10870,7 +11328,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 228.6 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -10912,7 +11370,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "R125")
+					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -10929,7 +11387,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d90095e2-357f-40ac-a11b-a3d37fa10a7e")
-		(property "Reference" "D116"
+		(property "Reference" "D21"
 			(at 248.92 240.03 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10991,7 +11449,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "D116")
+					(reference "D21")
 					(unit 1)
 				)
 			)
@@ -11008,7 +11466,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dac24e93-bf0e-4ddc-b83a-f9b4820102f5")
-		(property "Reference" "R129"
+		(property "Reference" "R29"
 			(at 228.6 153.06 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11028,7 +11486,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 228.6 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -11070,7 +11528,85 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "R129")
+					(reference "R29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 368.3 142.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dbf228a6-7467-4f98-a267-8bfe6c5bf1ef")
+		(property "Reference" "BP15"
+			(at 372.11 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BP_+5V_RED"
+			(at 372.11 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector:Banana_Jack_1Pin"
+			(at 368.3 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 368.3 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 368.3 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f34933a6-8196-45c6-9687-3366b337aff0")
+		)
+		(instances
+			(project "Digital_Logic_Trainer_33510"
+				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
+					(reference "BP15")
 					(unit 1)
 				)
 			)
@@ -11087,7 +11623,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ddb2c99e-0592-4999-81d8-0cf5f685c1a3")
-		(property "Reference" "D103"
+		(property "Reference" "D8"
 			(at 91.44 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11149,7 +11685,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "D103")
+					(reference "D8")
 					(unit 1)
 				)
 			)
@@ -11187,7 +11723,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q"
+		(property "Footprint" "Button_Switch_THT:SW_CK_JS202011CQN_DPDT_Straight"
 			(at 43.18 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -11270,7 +11806,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q"
+		(property "Footprint" "Button_Switch_THT:SW_CK_JS202011CQN_DPDT_Straight"
 			(at 43.18 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -11332,7 +11868,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e44679b3-e881-4b3a-a39d-4b7924a88e2a")
-		(property "Reference" "#PWR328"
+		(property "Reference" "#PWR046"
 			(at 257.81 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -11392,7 +11928,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "#PWR328")
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -11409,7 +11945,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e811f00c-fbdf-468c-a75a-a37ac892d61b")
-		(property "Reference" "R118"
+		(property "Reference" "R7"
 			(at 71.12 65.43 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11429,7 +11965,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 71.12 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -11471,7 +12007,163 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "R118")
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 368.3 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "edfd169b-8fa0-4279-82db-a6e9b4c659bc")
+		(property "Reference" "BP14"
+			(at 372.11 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BP_+5V_RED"
+			(at 372.11 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector:Banana_Jack_1Pin"
+			(at 368.3 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 368.3 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 368.3 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "26430ffc-8ac5-4f6a-86cf-68d85a63d05a")
+		)
+		(instances
+			(project "Digital_Logic_Trainer_33510"
+				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
+					(reference "BP14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 368.3 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f1330e30-34dc-42a8-9fbb-2c05a91db4de")
+		(property "Reference" "BP5"
+			(at 372.11 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BP_+5V_RED"
+			(at 372.11 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector:Banana_Jack_1Pin"
+			(at 368.3 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 368.3 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 368.3 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "62e363af-f5df-44ac-866e-ba585c1d3c1e")
+		)
+		(instances
+			(project "Digital_Logic_Trainer_33510"
+				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
+					(reference "BP5")
 					(unit 1)
 				)
 			)
@@ -11488,7 +12180,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f912aae4-d4a8-4485-a463-8f3ba1fe3677")
-		(property "Reference" "#PWR311"
+		(property "Reference" "#PWR022"
 			(at 33.02 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -11548,7 +12240,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "#PWR311")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -11565,7 +12257,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fcc79108-606e-4a7a-93c6-8f5face5cc24")
-		(property "Reference" "R128"
+		(property "Reference" "R27"
 			(at 228.6 123.85 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11585,7 +12277,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 228.6 127 0)
 			(hide yes)
 			(show_name no)
@@ -11627,7 +12319,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/fc660332-1aec-4804-b15e-e6a7f11b1bb7"
-					(reference "R128")
+					(reference "R27")
 					(unit 1)
 				)
 			)
@@ -11665,7 +12357,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q"
+		(property "Footprint" "Button_Switch_THT:SW_CK_JS202011CQN_DPDT_Straight"
 			(at 43.18 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -11748,7 +12440,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q"
+		(property "Footprint" "Button_Switch_THT:SW_CK_JS202011CQN_DPDT_Straight"
 			(at 200.66 179.07 0)
 			(hide yes)
 			(show_name no)

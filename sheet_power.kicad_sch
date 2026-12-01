@@ -3135,12 +3135,6 @@
 		(uuid "8ba839cc-015d-46bb-b7ed-514d517f7d70")
 	)
 	(junction
-		(at 327.66 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8e18d2ee-3743-4e0f-9256-a0cd14e951da")
-	)
-	(junction
 		(at 154.94 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3165,10 +3159,22 @@
 		(uuid "b3887920-347d-43bc-a17e-f4488d544775")
 	)
 	(junction
+		(at 327.66 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bc21fe25-d490-4de2-ab73-93d2cdaff6d8")
+	)
+	(junction
 		(at 91.44 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d710e70f-7582-452b-86cc-4e70fe2ba8d9")
+	)
+	(junction
+		(at 327.66 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dee6f868-198c-4c47-8cd7-94d0b26fd141")
 	)
 	(junction
 		(at 269.24 58.42)
@@ -3568,6 +3574,16 @@
 	)
 	(wire
 		(pts
+			(xy 367.03 49.53) (xy 367.03 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4311a6c1-9301-4af8-952f-e4a7a70ffb64")
+	)
+	(wire
+		(pts
 			(xy 132.08 163.83) (xy 132.08 167.64)
 		)
 		(stroke
@@ -3685,6 +3701,16 @@
 			(type default)
 		)
 		(uuid "5a413d10-a126-4d8e-92d7-1d281447507b")
+	)
+	(wire
+		(pts
+			(xy 327.66 58.42) (xy 327.66 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d7cb97c-d204-45ae-bfd4-0586e226b342")
 	)
 	(wire
 		(pts
@@ -3865,16 +3891,6 @@
 			(type default)
 		)
 		(uuid "8105b599-a502-4d91-be24-8bc4a605a20d")
-	)
-	(wire
-		(pts
-			(xy 327.66 55.88) (xy 327.66 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "83d3151d-de29-4a8f-b978-bd57520c0995")
 	)
 	(wire
 		(pts
@@ -4128,6 +4144,16 @@
 	)
 	(wire
 		(pts
+			(xy 327.66 55.88) (xy 327.66 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b179765d-5f77-4b81-a624-abe374443e47")
+	)
+	(wire
+		(pts
 			(xy 231.14 165.1) (xy 256.54 165.1)
 		)
 		(stroke
@@ -4265,6 +4291,16 @@
 			(type default)
 		)
 		(uuid "cae8851b-e376-4fb2-ad41-b3eff62454d9")
+	)
+	(wire
+		(pts
+			(xy 367.03 58.42) (xy 373.38 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb561a70-9d90-4511-b0d3-dde7cf522591")
 	)
 	(wire
 		(pts
@@ -4418,7 +4454,7 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 58.42) (xy 373.38 58.42)
+			(xy 364.49 49.53) (xy 367.03 49.53)
 		)
 		(stroke
 			(width 0)
@@ -4548,6 +4584,16 @@
 	)
 	(wire
 		(pts
+			(xy 327.66 58.42) (xy 337.82 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa7fe732-d1d3-4b42-b57e-f77a64d06dbd")
+	)
+	(wire
+		(pts
 			(xy 104.14 147.32) (xy 104.14 156.21)
 		)
 		(stroke
@@ -4558,7 +4604,7 @@
 	)
 	(wire
 		(pts
-			(xy 294.64 58.42) (xy 337.82 58.42)
+			(xy 294.64 58.42) (xy 327.66 58.42)
 		)
 		(stroke
 			(width 0)
@@ -4722,7 +4768,7 @@
 	)
 	(global_label "VCC_5V"
 		(shape bidirectional)
-		(at 365.76 58.42 180)
+		(at 364.49 49.53 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4731,7 +4777,7 @@
 		)
 		(uuid "74bfcc23-ab51-4c96-8965-404eaa5d73a2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 365.76 58.42 0)
+			(at 364.49 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4797,7 +4843,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "006368d5-65b5-4c75-964c-a6017a114829")
-		(property "Reference" "#PWR208"
+		(property "Reference" "#PWR016"
 			(at 358.14 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -4857,7 +4903,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a71411ee-6809-42d4-8583-09a716dfd44d"
-					(reference "#PWR208")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -4874,7 +4920,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "04b23394-4ece-4587-b1a9-92e536980b34")
-		(property "Reference" "C3"
+		(property "Reference" "C7"
 			(at 273.05 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4938,7 +4984,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a71411ee-6809-42d4-8583-09a716dfd44d"
-					(reference "C3")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -5035,7 +5081,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0e559cdc-9a3c-4aa1-972e-b57da0faab7f")
-		(property "Reference" "BP3"
+		(property "Reference" "BP1"
 			(at 332.74 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5096,7 +5142,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a71411ee-6809-42d4-8583-09a716dfd44d"
-					(reference "BP3")
+					(reference "BP1")
 					(unit 1)
 				)
 			)
@@ -5193,7 +5239,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "151e3a63-6d98-4743-b782-2e9069a21498")
-		(property "Reference" "#PWR201"
+		(property "Reference" "#PWR02"
 			(at 50.8 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -5253,7 +5299,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a71411ee-6809-42d4-8583-09a716dfd44d"
-					(reference "#PWR201")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -5426,7 +5472,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "242639d0-4509-452a-a6b8-190b6caa00f8")
-		(property "Reference" "#PWR209"
+		(property "Reference" "#PWR01"
 			(at 40.64 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -5486,7 +5532,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a71411ee-6809-42d4-8583-09a716dfd44d"
-					(reference "#PWR209")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -5503,7 +5549,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2bd6753e-e39d-4bbe-bd32-c136012ac8ea")
-		(property "Reference" "#PWR216"
+		(property "Reference" "#PWR015"
 			(at 326.39 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -5563,7 +5609,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a71411ee-6809-42d4-8583-09a716dfd44d"
-					(reference "#PWR216")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -5580,7 +5626,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2beaf2f4-c61a-47a8-b015-d7391acef332")
-		(property "Reference" "D2"
+		(property "Reference" "D3"
 			(at 209.55 156.21 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5644,7 +5690,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a71411ee-6809-42d4-8583-09a716dfd44d"
-					(reference "D2")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -5661,7 +5707,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2dc0f122-e2db-4bb2-a0e7-bb0ef018e550")
-		(property "Reference" "#PWR205"
+		(property "Reference" "#PWR09"
 			(at 243.84 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -5721,7 +5767,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a71411ee-6809-42d4-8583-09a716dfd44d"
-					(reference "#PWR205")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -5903,7 +5949,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "341a6f3c-b0bb-45ee-b7bf-0ffef9d6db5c")
-		(property "Reference" "R2"
+		(property "Reference" "R1"
 			(at 234.95 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5914,7 +5960,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "240R"
+		(property "Value" "220R"
 			(at 234.95 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5925,7 +5971,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 231.14 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -5967,7 +6013,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a71411ee-6809-42d4-8583-09a716dfd44d"
-					(reference "R2")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -6063,7 +6109,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "424bff87-eea3-41ec-9248-fb1eb2bddd82")
-		(property "Reference" "C4"
+		(property "Reference" "C2"
 			(at 107.95 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6127,7 +6173,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a71411ee-6809-42d4-8583-09a716dfd44d"
-					(reference "C4")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -6144,7 +6190,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "47aabd65-d97f-4b44-8afd-ae454695e9c1")
-		(property "Reference" "D3"
+		(property "Reference" "D2"
 			(at 170.18 229.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6206,7 +6252,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a71411ee-6809-42d4-8583-09a716dfd44d"
-					(reference "D3")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -6223,7 +6269,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4857f9c1-0753-4fe6-b595-fb676ec1c7e6")
-		(property "Reference" "C7"
+		(property "Reference" "C5"
 			(at 135.89 204.47 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6287,7 +6333,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a71411ee-6809-42d4-8583-09a716dfd44d"
-					(reference "C7")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -6304,7 +6350,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "489d05b9-8226-4bb6-80b1-7284b1596659")
-		(property "Reference" "#PWR206"
+		(property "Reference" "#PWR011"
 			(at 269.24 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -6364,7 +6410,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a71411ee-6809-42d4-8583-09a716dfd44d"
-					(reference "#PWR206")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -6381,7 +6427,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "49aa20c5-f618-4f36-95c2-dd32becfd2a6")
-		(property "Reference" "#PWR213"
+		(property "Reference" "#PWR013"
 			(at 289.56 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -6441,7 +6487,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a71411ee-6809-42d4-8583-09a716dfd44d"
-					(reference "#PWR213")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -6458,7 +6504,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4be70d39-5eea-439b-9519-d20252cd208b")
-		(property "Reference" "#PWR215"
+		(property "Reference" "#PWR012"
 			(at 276.86 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -6518,7 +6564,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a71411ee-6809-42d4-8583-09a716dfd44d"
-					(reference "#PWR215")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -6535,7 +6581,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "66a6cd42-2422-47b2-93cb-17dc5e368497")
-		(property "Reference" "#PWR204"
+		(property "Reference" "#PWR08"
 			(at 195.58 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -6595,7 +6641,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a71411ee-6809-42d4-8583-09a716dfd44d"
-					(reference "#PWR204")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -6699,7 +6745,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6701c499-86c2-4be0-9c33-cc90fcf7aff5")
-		(property "Reference" "C6"
+		(property "Reference" "C4"
 			(at 135.89 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6763,7 +6809,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a71411ee-6809-42d4-8583-09a716dfd44d"
-					(reference "C6")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -6864,7 +6910,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6f35d8a4-e6af-44cf-862f-f7a85dfb0fc1")
-		(property "Reference" "BP1"
+		(property "Reference" "BP3"
 			(at 382.27 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6925,7 +6971,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a71411ee-6809-42d4-8583-09a716dfd44d"
-					(reference "BP1")
+					(reference "BP3")
 					(unit 1)
 				)
 			)
@@ -7100,7 +7146,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7cb01544-e40e-4aff-bd1d-206bdd30593f")
-		(property "Reference" "R1"
+		(property "Reference" "R3"
 			(at 298.45 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7122,7 +7168,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 294.64 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -7164,7 +7210,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a71411ee-6809-42d4-8583-09a716dfd44d"
-					(reference "R1")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -7181,7 +7227,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "82fd06c9-4a9e-45c5-b088-f62169e7611d")
-		(property "Reference" "C2"
+		(property "Reference" "C6"
 			(at 247.65 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7245,7 +7291,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a71411ee-6809-42d4-8583-09a716dfd44d"
-					(reference "C2")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -7339,7 +7385,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "af796c09-c072-4b2a-b0c1-0ee103bf523e")
-		(property "Reference" "BP4"
+		(property "Reference" "BP2"
 			(at 332.74 215.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7400,7 +7446,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a71411ee-6809-42d4-8583-09a716dfd44d"
-					(reference "BP4")
+					(reference "BP2")
 					(unit 1)
 				)
 			)
@@ -7417,7 +7463,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b27da22a-36fb-4b1a-a653-29d0a8b9f05a")
-		(property "Reference" "#PWR207"
+		(property "Reference" "#PWR014"
 			(at 294.64 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -7477,7 +7523,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a71411ee-6809-42d4-8583-09a716dfd44d"
-					(reference "#PWR207")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -7494,7 +7540,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b3623bc8-701c-4de7-b0b8-e92edbf4bef7")
-		(property "Reference" "#PWR212"
+		(property "Reference" "#PWR010"
 			(at 256.54 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -7554,7 +7600,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a71411ee-6809-42d4-8583-09a716dfd44d"
-					(reference "#PWR212")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -7571,7 +7617,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b78d30dc-644d-48bb-9353-c86d451f5fe0")
-		(property "Reference" "BP2"
+		(property "Reference" "BP4"
 			(at 382.27 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7632,7 +7678,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a71411ee-6809-42d4-8583-09a716dfd44d"
-					(reference "BP2")
+					(reference "BP4")
 					(unit 1)
 				)
 			)
@@ -7649,7 +7695,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c2b17610-97f7-4178-8da4-935b4e2edfd9")
-		(property "Reference" "#PWR211"
+		(property "Reference" "#PWR07"
 			(at 132.08 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -7709,7 +7755,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a71411ee-6809-42d4-8583-09a716dfd44d"
-					(reference "#PWR211")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -7807,7 +7853,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c90f5add-f1d3-4af4-95ea-072d3efe09ad")
-		(property "Reference" "#PWR203"
+		(property "Reference" "#PWR05"
 			(at 111.76 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -7867,7 +7913,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a71411ee-6809-42d4-8583-09a716dfd44d"
-					(reference "#PWR203")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -7884,7 +7930,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cb8b4487-bd60-4416-9395-2ab4dc1dc306")
-		(property "Reference" "R3"
+		(property "Reference" "R2"
 			(at 234.95 208.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7895,7 +7941,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "240R"
+		(property "Value" "220R"
 			(at 234.95 212.09 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7906,7 +7952,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 231.14 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -7948,7 +7994,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a71411ee-6809-42d4-8583-09a716dfd44d"
-					(reference "R3")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -8127,7 +8173,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d763949e-c3d5-4028-b04a-c4fe90affeba")
-		(property "Reference" "C5"
+		(property "Reference" "C3"
 			(at 107.95 204.47 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8191,7 +8237,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a71411ee-6809-42d4-8583-09a716dfd44d"
-					(reference "C5")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -8305,7 +8351,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e15e46ac-9cf4-4bbf-af2c-1ca734193e7a")
-		(property "Reference" "#PWR214"
+		(property "Reference" "#PWR06"
 			(at 118.11 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -8365,7 +8411,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a71411ee-6809-42d4-8583-09a716dfd44d"
-					(reference "#PWR214")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -8538,7 +8584,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eb49a466-e930-42cc-8d16-183d20d0f2d5")
-		(property "Reference" "#PWR202"
+		(property "Reference" "#PWR03"
 			(at 91.44 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -8598,7 +8644,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a71411ee-6809-42d4-8583-09a716dfd44d"
-					(reference "#PWR202")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -8868,7 +8914,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fc3eae59-2366-475e-b64f-a072aa79e788")
-		(property "Reference" "#PWR210"
+		(property "Reference" "#PWR04"
 			(at 104.14 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -8928,7 +8974,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a71411ee-6809-42d4-8583-09a716dfd44d"
-					(reference "#PWR210")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)

@@ -614,7 +614,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Generic:Conn_01x02"
+		(symbol "Connector_Generic:Conn_01x01"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -634,8 +634,8 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x02"
-				(at 0 -5.08 0)
+			(property "Value" "Conn_01x01"
+				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -666,7 +666,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -699,10 +699,10 @@
 					)
 				)
 			)
-			(symbol "Conn_01x02_1_1"
+			(symbol "Conn_01x01_1_1"
 				(rectangle
 					(start -1.27 1.27)
-					(end 1.27 -3.81)
+					(end 1.27 -1.27)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -722,17 +722,6 @@
 						(type none)
 					)
 				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
 				(pin passive line
 					(at -5.08 0 0)
 					(length 3.81)
@@ -744,240 +733,6 @@
 						)
 					)
 					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Connector_Generic:Conn_01x04"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x04"
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x04_1_1"
-				(rectangle
-					(start -1.27 3.81)
-					(end 1.27 -6.35)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -4.953)
-					(end 0 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 3.81)
-					(name "Pin_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2527,6 +2282,12 @@
 		(uuid "53983cb5-b7ee-4ab0-a950-11340dd07937")
 	)
 	(junction
+		(at 60.96 215.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "55b6431e-5860-4000-a5d1-b2b6501b1143")
+	)
+	(junction
 		(at 139.7 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2628,16 +2389,6 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 215.9) (xy 86.36 215.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e19db85-29b2-45d1-a882-bc79bcc5a4fb")
-	)
-	(wire
-		(pts
 			(xy 124.46 106.68) (xy 142.24 106.68)
 		)
 		(stroke
@@ -2648,6 +2399,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 215.9) (xy 60.96 217.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35d58776-3d40-4b70-bf4f-02ed1fa86f9b")
+	)
+	(wire
+		(pts
 			(xy 142.24 40.64) (xy 142.24 50.8)
 		)
 		(stroke
@@ -2655,6 +2416,16 @@
 			(type default)
 		)
 		(uuid "37f8b15b-46a0-42d1-87bc-2d554eb1f451")
+	)
+	(wire
+		(pts
+			(xy 60.96 215.9) (xy 86.36 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38f4dc29-5500-41c3-8d2d-c370cf6aecd7")
 	)
 	(wire
 		(pts
@@ -2688,7 +2459,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 209.55) (xy 60.96 217.17)
+			(xy 60.96 209.55) (xy 60.96 215.9)
 		)
 		(stroke
 			(width 0)
@@ -2718,7 +2489,7 @@
 	)
 	(wire
 		(pts
-			(xy 335.28 114.3) (xy 350.52 114.3)
+			(xy 321.31 123.19) (xy 336.55 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2808,7 +2579,7 @@
 	)
 	(wire
 		(pts
-			(xy 335.28 106.68) (xy 350.52 106.68)
+			(xy 321.31 100.33) (xy 336.55 100.33)
 		)
 		(stroke
 			(width 0)
@@ -2848,7 +2619,7 @@
 	)
 	(wire
 		(pts
-			(xy 304.8 177.8) (xy 309.88 177.8)
+			(xy 304.8 182.88) (xy 309.88 182.88)
 		)
 		(stroke
 			(width 0)
@@ -2948,7 +2719,7 @@
 	)
 	(wire
 		(pts
-			(xy 335.28 109.22) (xy 350.52 109.22)
+			(xy 321.31 107.95) (xy 336.55 107.95)
 		)
 		(stroke
 			(width 0)
@@ -3018,7 +2789,7 @@
 	)
 	(wire
 		(pts
-			(xy 335.28 111.76) (xy 350.52 111.76)
+			(xy 321.31 115.57) (xy 336.55 115.57)
 		)
 		(stroke
 			(width 0)
@@ -3138,13 +2909,23 @@
 	)
 	(wire
 		(pts
-			(xy 304.8 177.8) (xy 304.8 189.23)
+			(xy 304.8 182.88) (xy 304.8 189.23)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "c3248da5-071b-4924-acdb-d36ea0520a44")
+	)
+	(wire
+		(pts
+			(xy 35.56 215.9) (xy 60.96 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c54dc53b-b454-4fdb-b4c1-ef5a56c6576b")
 	)
 	(wire
 		(pts
@@ -3297,7 +3078,7 @@
 		(uuid "0169b178-57c0-4796-8aa1-cece0dcfb772")
 	)
 	(label "PB1_Q"
-		(at 335.28 106.68 0)
+		(at 321.31 100.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3327,7 +3108,7 @@
 		(uuid "331d95c7-892c-441a-90c9-ccd5ffec9b66")
 	)
 	(label "PB2_Q"
-		(at 335.28 111.76 0)
+		(at 321.31 115.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3347,7 +3128,7 @@
 		(uuid "54c843d4-7c8c-4b14-95fd-4e2c782d6d61")
 	)
 	(label "PB1_QB"
-		(at 335.28 109.22 0)
+		(at 321.31 107.95 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3377,7 +3158,7 @@
 		(uuid "bc455d14-0332-4e65-a52b-b9bdb56298c1")
 	)
 	(label "PB2_QB"
-		(at 335.28 114.3 0)
+		(at 321.31 123.19 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3505,7 +3286,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0c0e8fad-8ced-4d15-9406-c28d387f598f")
-		(property "Reference" "C304"
+		(property "Reference" "C10"
 			(at 39.37 204.47 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3569,7 +3350,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
-					(reference "C304")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -3586,7 +3367,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0ce91690-7769-4dc9-80c3-8862d5f356b0")
-		(property "Reference" "R304"
+		(property "Reference" "R37"
 			(at 46.99 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3608,7 +3389,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 43.18 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -3650,7 +3431,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
-					(reference "R304")
+					(reference "R37")
 					(unit 1)
 				)
 			)
@@ -3667,7 +3448,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1242d0dd-6f8e-4047-a412-22af29e3988d")
-		(property "Reference" "R303"
+		(property "Reference" "R40"
 			(at 228.6 47.62 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3687,7 +3468,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 228.6 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -3729,7 +3510,85 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
-					(reference "R303")
+					(reference "R40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 341.63 100.33 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2837a711-316f-4aa7-b915-d0f89178c1f9")
+		(property "Reference" "BP23"
+			(at 345.44 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BP_+5V_RED"
+			(at 345.44 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector:Banana_Jack_1Pin"
+			(at 341.63 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 341.63 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 341.63 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "33b43418-2690-44f3-9a8e-fa2f89d21d4d")
+		)
+		(instances
+			(project "Digital_Logic_Trainer_33510"
+				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
+					(reference "BP23")
 					(unit 1)
 				)
 			)
@@ -3746,7 +3605,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2a2ef753-e824-4f0e-9002-664536b9184b")
-		(property "Reference" "#PWR401"
+		(property "Reference" "#PWR049"
 			(at 43.18 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -3806,7 +3665,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
-					(reference "#PWR401")
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -3823,7 +3682,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "333aa5c3-56e6-488b-abed-016594e6eb23")
-		(property "Reference" "R309"
+		(property "Reference" "R44"
 			(at 269.24 192.3 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3843,7 +3702,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 269.24 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -3885,7 +3744,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
-					(reference "R309")
+					(reference "R44")
 					(unit 1)
 				)
 			)
@@ -3902,7 +3761,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3f1492bf-3b00-4694-9118-4f789f6758f4")
-		(property "Reference" "R307"
+		(property "Reference" "R38"
 			(at 177.8 161.29 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3922,7 +3781,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 177.8 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -3964,7 +3823,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
-					(reference "R307")
+					(reference "R38")
 					(unit 1)
 				)
 			)
@@ -3981,7 +3840,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "41caaae0-0ff2-461a-94c3-37638a833582")
-		(property "Reference" "R302"
+		(property "Reference" "R39"
 			(at 228.6 29.84 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4001,7 +3860,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 228.6 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -4043,7 +3902,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
-					(reference "R302")
+					(reference "R39")
 					(unit 1)
 				)
 			)
@@ -4407,7 +4266,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "50baa182-5d27-46dd-a7ec-344fc77f153f")
-		(property "Reference" "#PWR407"
+		(property "Reference" "#PWR051"
 			(at 60.96 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -4467,7 +4326,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
-					(reference "#PWR407")
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -4484,7 +4343,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "56afa624-2bcb-467f-81b0-5f8729890d22")
-		(property "Reference" "R308"
+		(property "Reference" "R43"
 			(at 269.24 172 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4504,7 +4363,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 269.24 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -4546,7 +4405,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
-					(reference "R308")
+					(reference "R43")
 					(unit 1)
 				)
 			)
@@ -4563,7 +4422,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "63315a7c-809b-45d6-98ff-8345257a93b1")
-		(property "Reference" "#PWR408"
+		(property "Reference" "#PWR055"
 			(at 304.8 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -4623,7 +4482,85 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
-					(reference "#PWR408")
+					(reference "#PWR055")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 341.63 107.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6b603b9a-dca9-4562-8c27-720a6b4388ed")
+		(property "Reference" "BP24"
+			(at 345.44 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BP_+5V_RED"
+			(at 345.44 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector:Banana_Jack_1Pin"
+			(at 341.63 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 341.63 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 341.63 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c144a467-8506-4b92-af71-a3663f979787")
+		)
+		(instances
+			(project "Digital_Logic_Trainer_33510"
+				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
+					(reference "BP24")
 					(unit 1)
 				)
 			)
@@ -4640,7 +4577,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6cb2e7e5-337d-497a-9658-51d8a21b3496")
-		(property "Reference" "C302"
+		(property "Reference" "C12"
 			(at 77.47 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4704,86 +4641,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
-					(reference "C302")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 314.96 175.26 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "714a95a7-df9b-45a9-8f8e-a7160f5a8e62")
-		(property "Reference" "J_CLK"
-			(at 314.96 168.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "CLK_OUT"
-			(at 314.96 182.88 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
-			(at 314.96 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 314.96 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 314.96 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fae20a4d-117a-4f6a-8f5a-c2a599cfe354")
-		)
-		(pin "2"
-			(uuid "c77a4589-c4e6-43d4-aec5-61810ef18725")
-		)
-		(instances
-			(project "Digital_Logic_Trainer_33510"
-				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
-					(reference "J_CLK")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -4997,7 +4855,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "88b473c8-d5ed-48a1-9862-57a0dd4c392c")
-		(property "Reference" "R306"
+		(property "Reference" "R42"
 			(at 228.6 113.66 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5017,7 +4875,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 228.6 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -5059,7 +4917,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
-					(reference "R306")
+					(reference "R42")
 					(unit 1)
 				)
 			)
@@ -5076,7 +4934,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "88bab4cc-d329-4696-a218-f3cb7a5ca584")
-		(property "Reference" "C303"
+		(property "Reference" "C13"
 			(at 77.47 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5140,7 +4998,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
-					(reference "C303")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -5157,7 +5015,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9488b72c-6e94-410c-b862-44e525705809")
-		(property "Reference" "#PWR403"
+		(property "Reference" "#PWR050"
 			(at 43.18 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -5217,7 +5075,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
-					(reference "#PWR403")
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
@@ -5349,7 +5207,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9aa080f5-cff5-44bf-b153-bffc72b00d9b")
-		(property "Reference" "C301"
+		(property "Reference" "C15"
 			(at 369.57 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5413,7 +5271,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
-					(reference "C301")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -5431,7 +5289,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9e696550-8c7d-4994-9b57-72c10c2e0157")
-		(property "Reference" "SW_RNG"
+		(property "Reference" "SW_RNG1"
 			(at 111.76 179.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5499,7 +5357,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
-					(reference "SW_RNG")
+					(reference "SW_RNG1")
 					(unit 1)
 				)
 			)
@@ -5516,7 +5374,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a53b33a1-b0a7-44ff-969b-afe03350ee72")
-		(property "Reference" "#PWR406"
+		(property "Reference" "#PWR057"
 			(at 365.76 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -5576,7 +5434,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
-					(reference "#PWR406")
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -5593,7 +5451,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aa287fc4-b263-4fdb-9ce3-684b946d4736")
-		(property "Reference" "#PWR404"
+		(property "Reference" "#PWR053"
 			(at 73.66 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -5653,7 +5511,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
-					(reference "#PWR404")
+					(reference "#PWR053")
 					(unit 1)
 				)
 			)
@@ -5670,7 +5528,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aeaa9f84-a100-495b-80d1-1d5c34ca73f2")
-		(property "Reference" "#PWR402"
+		(property "Reference" "#PWR052"
 			(at 73.66 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -5730,92 +5588,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
-					(reference "#PWR402")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x04")
-		(at 355.6 109.22 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b2034a84-ca18-4508-bbbe-4c183eaff601")
-		(property "Reference" "J_PB"
-			(at 355.6 100.33 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PB1_PB2_OUT"
-			(at 355.6 119.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical"
-			(at 355.6 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 355.6 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 355.6 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d08e5baf-027e-429a-9386-f9c09fb1e699")
-		)
-		(pin "2"
-			(uuid "e5fb047b-b52f-49eb-8807-b46cf9ae501c")
-		)
-		(pin "3"
-			(uuid "447e10c4-af48-4e58-a913-9fb51ee7eded")
-		)
-		(pin "4"
-			(uuid "c455f433-6070-4611-a389-0340d62fbc89")
-		)
-		(instances
-			(project "Digital_Logic_Trainer_33510"
-				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
-					(reference "J_PB")
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -5832,7 +5605,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b75e61b8-f444-4ea5-85f0-496f1d1ce451")
-		(property "Reference" "R301"
+		(property "Reference" "R36"
 			(at 46.99 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5854,7 +5627,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 43.18 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -5896,7 +5669,85 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
-					(reference "R301")
+					(reference "R36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 314.96 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bc73336f-3d03-429b-9e8f-0281d218a67b")
+		(property "Reference" "BP22"
+			(at 318.77 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BP_+5V_RED"
+			(at 318.77 185.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector:Banana_Jack_1Pin"
+			(at 314.96 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 314.96 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 314.96 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bcdc7adc-1853-462c-962d-240d92af2fdd")
+		)
+		(instances
+			(project "Digital_Logic_Trainer_33510"
+				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
+					(reference "BP22")
 					(unit 1)
 				)
 			)
@@ -5913,7 +5764,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c6a74a72-f16e-4ddb-b00e-3e223c586704")
-		(property "Reference" "C306"
+		(property "Reference" "C14"
 			(at 90.17 204.47 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5977,7 +5828,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
-					(reference "C306")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -6109,7 +5960,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d11126b7-6353-41c9-98c8-ce31a6339904")
-		(property "Reference" "#PWR405"
+		(property "Reference" "#PWR056"
 			(at 335.28 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -6169,7 +6020,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
-					(reference "#PWR405")
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
@@ -6301,7 +6152,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d8717e41-5775-4419-97bb-a05b36fb2d8e")
-		(property "Reference" "D301"
+		(property "Reference" "D22"
 			(at 294.64 191.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6363,7 +6214,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
-					(reference "D301")
+					(reference "D22")
 					(unit 1)
 				)
 			)
@@ -6380,7 +6231,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "df3a4386-6202-4cb8-b73c-cf0fb850868b")
-		(property "Reference" "R305"
+		(property "Reference" "R41"
 			(at 228.6 95.88 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6400,7 +6251,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 228.6 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -6442,7 +6293,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
-					(reference "R305")
+					(reference "R41")
 					(unit 1)
 				)
 			)
@@ -6524,6 +6375,84 @@
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
 					(reference "PB1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 341.63 115.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f14f851f-498a-4bdb-9d79-99c0d2c67bb5")
+		(property "Reference" "BP25"
+			(at 345.44 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BP_+5V_RED"
+			(at 345.44 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector:Banana_Jack_1Pin"
+			(at 341.63 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 341.63 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 341.63 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e2805039-e185-4256-aced-733264b14fec")
+		)
+		(instances
+			(project "Digital_Logic_Trainer_33510"
+				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
+					(reference "BP25")
 					(unit 1)
 				)
 			)
@@ -6621,7 +6550,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f4cf8841-c7b1-42c8-bf64-977d05289e49")
-		(property "Reference" "#PWR409"
+		(property "Reference" "#PWR054"
 			(at 303.53 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -6681,7 +6610,163 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
-					(reference "#PWR409")
+					(reference "#PWR054")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 341.63 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f54790ea-ad20-4d02-a343-0ec0bbe0f598")
+		(property "Reference" "BP26"
+			(at 345.44 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BP_+5V_RED"
+			(at 345.44 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector:Banana_Jack_1Pin"
+			(at 341.63 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 341.63 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 341.63 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3e6aa8b4-8364-42e4-a1f9-8d22e6eaa023")
+		)
+		(instances
+			(project "Digital_Logic_Trainer_33510"
+				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
+					(reference "BP26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 314.96 175.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f703ae6c-5f4f-49a5-960d-26793837f41e")
+		(property "Reference" "BP21"
+			(at 318.77 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BP_+5V_RED"
+			(at 318.77 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector:Banana_Jack_1Pin"
+			(at 314.96 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 314.96 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 314.96 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "100e7ecd-19f9-4d74-bb58-2d79169774e8")
+		)
+		(instances
+			(project "Digital_Logic_Trainer_33510"
+				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
+					(reference "BP21")
 					(unit 1)
 				)
 			)
@@ -6698,7 +6783,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fe03a2fa-2bb0-4867-b0e2-d2329031b52d")
-		(property "Reference" "C305"
+		(property "Reference" "C11"
 			(at 64.77 204.47 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6762,7 +6847,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/a3168165-d640-4723-b325-27b4b6ad3d91"
-					(reference "C305")
+					(reference "C11")
 					(unit 1)
 				)
 			)

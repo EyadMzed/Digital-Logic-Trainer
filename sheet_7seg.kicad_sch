@@ -6171,7 +6171,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "005057e0-6e6a-42d0-90c1-87dd675e2652")
-		(property "Reference" "R515"
+		(property "Reference" "R104"
 			(at 242.8 203.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6235,7 +6235,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R515")
+					(reference "R104")
 					(unit 1)
 				)
 			)
@@ -6253,7 +6253,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0654fdb7-e2ca-4a00-a68c-e581698e8fa0")
-		(property "Reference" "J_D2"
+		(property "Reference" "J_D3"
 			(at 223.52 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6321,7 +6321,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "J_D2")
+					(reference "J_D3")
 					(unit 1)
 				)
 			)
@@ -6338,7 +6338,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0a5253a7-82ce-4961-b339-c1b5810230a4")
-		(property "Reference" "R522"
+		(property "Reference" "R90"
 			(at 144.78 97.43 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6358,7 +6358,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 144.78 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -6400,7 +6400,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R522")
+					(reference "R90")
 					(unit 1)
 				)
 			)
@@ -6417,7 +6417,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0affa0a4-5e71-4dec-8c8e-642c561c1971")
-		(property "Reference" "R541"
+		(property "Reference" "R117"
 			(at 337.82 183.79 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6437,7 +6437,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 337.82 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -6479,7 +6479,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R541")
+					(reference "R117")
 					(unit 1)
 				)
 			)
@@ -6496,7 +6496,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "154bee19-237d-419c-a0f7-f35dad9161a2")
-		(property "Reference" "#PWR612"
+		(property "Reference" "#PWR072"
 			(at 93.98 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -6556,7 +6556,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "#PWR612")
+					(reference "#PWR072")
 					(unit 1)
 				)
 			)
@@ -6573,7 +6573,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "18d06d24-6af5-4c1e-9c50-1f282aebad3e")
-		(property "Reference" "R510"
+		(property "Reference" "R80"
 			(at 40.87 203.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6637,7 +6637,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R510")
+					(reference "R80")
 					(unit 1)
 				)
 			)
@@ -6654,7 +6654,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1b4d3c02-f060-43e8-8162-86d926f832cf")
-		(property "Reference" "R542"
+		(property "Reference" "R118"
 			(at 337.82 195.22 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6674,7 +6674,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 337.82 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -6716,7 +6716,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R542")
+					(reference "R118")
 					(unit 1)
 				)
 			)
@@ -6819,7 +6819,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "202c17c2-c2df-4847-9566-2c3e0cf4954d")
-		(property "Reference" "#PWR618"
+		(property "Reference" "#PWR084"
 			(at 307.34 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -6879,7 +6879,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "#PWR618")
+					(reference "#PWR084")
 					(unit 1)
 				)
 			)
@@ -6896,7 +6896,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "24a10ebe-073b-432b-9ffc-e364cf161324")
-		(property "Reference" "R504"
+		(property "Reference" "R83"
 			(at 58.65 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6960,7 +6960,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R504")
+					(reference "R83")
 					(unit 1)
 				)
 			)
@@ -6977,7 +6977,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2652dcc1-2135-4c3b-91e3-1f0ac1c9b996")
-		(property "Reference" "C504"
+		(property "Reference" "C21"
 			(at 311.15 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7041,7 +7041,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "C504")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -7058,7 +7058,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "28b02d00-ea6d-40cd-8858-dbec8b06aed7")
-		(property "Reference" "#PWR608"
+		(property "Reference" "#PWR083"
 			(at 307.34 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -7118,7 +7118,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "#PWR608")
+					(reference "#PWR083")
 					(unit 1)
 				)
 			)
@@ -7135,7 +7135,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2cc509f6-3ef0-400c-9cb4-2957a7c18778")
-		(property "Reference" "C502"
+		(property "Reference" "C20"
 			(at 311.15 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7199,7 +7199,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "C502")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -7216,7 +7216,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2ebdfe65-26a1-4dfe-9bf4-20df418405ee")
-		(property "Reference" "R513"
+		(property "Reference" "R100"
 			(at 225.02 203.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7280,7 +7280,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R513")
+					(reference "R100")
 					(unit 1)
 				)
 			)
@@ -7297,7 +7297,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "318035ee-7832-4564-ad1d-1e8b8dcd49dd")
-		(property "Reference" "#PWR615"
+		(property "Reference" "#PWR076"
 			(at 200.66 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -7357,7 +7357,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "#PWR615")
+					(reference "#PWR076")
 					(unit 1)
 				)
 			)
@@ -7374,7 +7374,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "318f8a93-4519-416f-ab79-5280c50fa306")
-		(property "Reference" "R529"
+		(property "Reference" "R112"
 			(at 337.82 97.43 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7394,7 +7394,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 337.82 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -7436,7 +7436,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R529")
+					(reference "R112")
 					(unit 1)
 				)
 			)
@@ -7453,7 +7453,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3536687d-c47a-4db8-a4bc-ae53e1661b7d")
-		(property "Reference" "R523"
+		(property "Reference" "R91"
 			(at 144.78 108.86 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7473,7 +7473,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 144.78 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -7515,7 +7515,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R523")
+					(reference "R91")
 					(unit 1)
 				)
 			)
@@ -7532,7 +7532,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "367280b3-05d1-4c3e-858b-ac1016adec7d")
-		(property "Reference" "R502"
+		(property "Reference" "R79"
 			(at 40.87 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7596,7 +7596,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R502")
+					(reference "R79")
 					(unit 1)
 				)
 			)
@@ -7613,7 +7613,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "40e3023b-2a8f-49fe-86d3-763dcc3f4167")
-		(property "Reference" "R501"
+		(property "Reference" "R77"
 			(at 31.98 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7677,7 +7677,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R501")
+					(reference "R77")
 					(unit 1)
 				)
 			)
@@ -7694,7 +7694,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "41640831-08e5-4e69-a2ef-b7963addf6be")
-		(property "Reference" "#PWR610"
+		(property "Reference" "#PWR085"
 			(at 393.7 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -7754,7 +7754,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "#PWR610")
+					(reference "#PWR085")
 					(unit 1)
 				)
 			)
@@ -7771,7 +7771,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "43b25738-0296-4be1-a875-bfaf6d36d309")
-		(property "Reference" "R528"
+		(property "Reference" "R111"
 			(at 337.82 86 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7791,7 +7791,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 337.82 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -7833,7 +7833,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R528")
+					(reference "R111")
 					(unit 1)
 				)
 			)
@@ -7851,7 +7851,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "48b51c52-858d-44f3-941e-460bc49680bf")
-		(property "Reference" "J_D3"
+		(property "Reference" "J_D2"
 			(at 30.48 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7919,7 +7919,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "J_D3")
+					(reference "J_D2")
 					(unit 1)
 				)
 			)
@@ -7936,7 +7936,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4b55df7c-9d19-4bab-a69e-258e90df9921")
-		(property "Reference" "#PWR605"
+		(property "Reference" "#PWR075"
 			(at 200.66 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -7996,7 +7996,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "#PWR605")
+					(reference "#PWR075")
 					(unit 1)
 				)
 			)
@@ -8013,7 +8013,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4e69e1bf-79f4-42ad-89db-e7a06ab2ed40")
-		(property "Reference" "R537"
+		(property "Reference" "R98"
 			(at 144.78 218.08 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8033,7 +8033,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 144.78 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -8075,7 +8075,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R537")
+					(reference "R98")
 					(unit 1)
 				)
 			)
@@ -8092,7 +8092,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4faf0b66-dade-408f-af91-b347c927fff6")
-		(property "Reference" "R520"
+		(property "Reference" "R88"
 			(at 144.78 74.57 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8112,7 +8112,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 144.78 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -8154,7 +8154,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R520")
+					(reference "R88")
 					(unit 1)
 				)
 			)
@@ -8171,7 +8171,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4ff3b4e6-5203-4320-9f64-029e55cba72e")
-		(property "Reference" "C503"
+		(property "Reference" "C19"
 			(at 118.11 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8235,7 +8235,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "C503")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -8252,7 +8252,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "527ef692-3970-4571-b2e8-46105b9dca3e")
-		(property "Reference" "C501"
+		(property "Reference" "C18"
 			(at 118.11 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8316,7 +8316,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "C501")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -8436,7 +8436,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5b6787de-620c-4d91-9e2d-10a1c22efb7e")
-		(property "Reference" "DS2"
+		(property "Reference" "DS3"
 			(at 381 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8522,7 +8522,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "DS2")
+					(reference "DS3")
 					(unit 1)
 				)
 			)
@@ -8539,7 +8539,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5d1b89c0-2372-4ead-90bc-16e8ababa560")
-		(property "Reference" "#PWR609"
+		(property "Reference" "#PWR079"
 			(at 264.16 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -8599,7 +8599,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "#PWR609")
+					(reference "#PWR079")
 					(unit 1)
 				)
 			)
@@ -8739,7 +8739,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "63281c2b-8aba-441c-8b45-d9399f6ff6f6")
-		(property "Reference" "#PWR617"
+		(property "Reference" "#PWR082"
 			(at 287.02 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -8799,7 +8799,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "#PWR617")
+					(reference "#PWR082")
 					(unit 1)
 				)
 			)
@@ -8816,7 +8816,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "660cf292-5de8-466e-a1c5-21a802330404")
-		(property "Reference" "R509"
+		(property "Reference" "R78"
 			(at 31.98 203.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8880,7 +8880,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R509")
+					(reference "R78")
 					(unit 1)
 				)
 			)
@@ -8897,7 +8897,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6a76b1dd-fe40-43a2-bbab-8cddd13a68b6")
-		(property "Reference" "#PWR603"
+		(property "Reference" "#PWR073"
 			(at 114.3 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -8957,7 +8957,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "#PWR603")
+					(reference "#PWR073")
 					(unit 1)
 				)
 			)
@@ -8974,7 +8974,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6afcfacb-9b1d-4fdb-ac97-73eb025c6ae3")
-		(property "Reference" "R514"
+		(property "Reference" "R102"
 			(at 233.91 203.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9038,7 +9038,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R514")
+					(reference "R102")
 					(unit 1)
 				)
 			)
@@ -9055,7 +9055,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7085af03-6b06-4ce6-a150-e3a0f7e20dfa")
-		(property "Reference" "R534"
+		(property "Reference" "R95"
 			(at 144.78 183.79 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9075,7 +9075,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 144.78 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -9117,7 +9117,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R534")
+					(reference "R95")
 					(unit 1)
 				)
 			)
@@ -9134,7 +9134,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "77c5b250-b1ab-4fdd-868e-ed8aae2b53a2")
-		(property "Reference" "R532"
+		(property "Reference" "R93"
 			(at 144.78 160.93 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9154,7 +9154,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 144.78 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -9196,7 +9196,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R532")
+					(reference "R93")
 					(unit 1)
 				)
 			)
@@ -9213,7 +9213,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7855ffe4-3450-4349-8b77-52f93ceee0aa")
-		(property "Reference" "R517"
+		(property "Reference" "R85"
 			(at 144.78 40.28 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9233,7 +9233,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 144.78 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -9275,7 +9275,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R517")
+					(reference "R85")
 					(unit 1)
 				)
 			)
@@ -9292,7 +9292,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "81e35136-94b9-4a8e-87f8-366afb236053")
-		(property "Reference" "#PWR607"
+		(property "Reference" "#PWR081"
 			(at 287.02 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -9352,7 +9352,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "#PWR607")
+					(reference "#PWR081")
 					(unit 1)
 				)
 			)
@@ -9369,7 +9369,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "823bd7cc-29e4-4fb9-b28b-d4b664cc9cca")
-		(property "Reference" "R506"
+		(property "Reference" "R101"
 			(at 233.91 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9433,7 +9433,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R506")
+					(reference "R101")
 					(unit 1)
 				)
 			)
@@ -9450,7 +9450,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "84011553-788c-4b0b-a989-85a939b7e87d")
-		(property "Reference" "R524"
+		(property "Reference" "R107"
 			(at 337.82 40.28 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9470,7 +9470,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 337.82 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -9512,7 +9512,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R524")
+					(reference "R107")
 					(unit 1)
 				)
 			)
@@ -9529,7 +9529,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "87ac47d8-5c31-4631-8a29-6e8705f75458")
-		(property "Reference" "#PWR602"
+		(property "Reference" "#PWR071"
 			(at 93.98 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -9589,7 +9589,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "#PWR602")
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)
@@ -9606,7 +9606,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8902001e-7162-4725-bc75-44f5af5fd2bd")
-		(property "Reference" "R512"
+		(property "Reference" "R84"
 			(at 58.65 203.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9670,7 +9670,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R512")
+					(reference "R84")
 					(unit 1)
 				)
 			)
@@ -9687,7 +9687,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8a4210e2-5499-46af-890d-13acf4e25849")
-		(property "Reference" "R521"
+		(property "Reference" "R89"
 			(at 144.78 86 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9707,7 +9707,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 144.78 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -9749,7 +9749,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R521")
+					(reference "R89")
 					(unit 1)
 				)
 			)
@@ -9766,7 +9766,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8d801b13-b1c1-4ef4-b347-1355b703ec5f")
-		(property "Reference" "R526"
+		(property "Reference" "R109"
 			(at 337.82 63.14 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9786,7 +9786,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 337.82 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -9828,7 +9828,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R526")
+					(reference "R109")
 					(unit 1)
 				)
 			)
@@ -9845,7 +9845,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "92e357a5-1bd6-4765-830f-5e5caa4596fe")
-		(property "Reference" "R516"
+		(property "Reference" "R106"
 			(at 251.69 203.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9909,7 +9909,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R516")
+					(reference "R106")
 					(unit 1)
 				)
 			)
@@ -9926,7 +9926,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "93dc8ec2-5295-402d-9f52-f99e73f41cf3")
-		(property "Reference" "R525"
+		(property "Reference" "R108"
 			(at 337.82 51.71 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9946,7 +9946,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 337.82 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -9988,7 +9988,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R525")
+					(reference "R108")
 					(unit 1)
 				)
 			)
@@ -10005,7 +10005,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "94a4cb0d-96ad-4f57-b9b3-1ab399383ad9")
-		(property "Reference" "R527"
+		(property "Reference" "R110"
 			(at 337.82 74.57 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10025,7 +10025,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 337.82 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -10067,7 +10067,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R527")
+					(reference "R110")
 					(unit 1)
 				)
 			)
@@ -10084,7 +10084,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9505619f-ac80-4963-93a5-8f447a5011fd")
-		(property "Reference" "R503"
+		(property "Reference" "R81"
 			(at 49.76 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10148,7 +10148,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R503")
+					(reference "R81")
 					(unit 1)
 				)
 			)
@@ -10165,7 +10165,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9bfe096c-202d-4fb5-8dcb-1d19d19f04ea")
-		(property "Reference" "#PWR616"
+		(property "Reference" "#PWR078"
 			(at 236.22 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -10225,7 +10225,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "#PWR616")
+					(reference "#PWR078")
 					(unit 1)
 				)
 			)
@@ -10242,7 +10242,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a1b89b94-481e-496f-9c47-c19c1e1e1df1")
-		(property "Reference" "R538"
+		(property "Reference" "R114"
 			(at 337.82 149.5 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10262,7 +10262,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 337.82 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -10304,7 +10304,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R538")
+					(reference "R114")
 					(unit 1)
 				)
 			)
@@ -10321,7 +10321,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a7590f8d-73d3-4a4d-9d5e-a78a8bc6a6ad")
-		(property "Reference" "U7"
+		(property "Reference" "U8"
 			(at 281.94 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10427,7 +10427,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "U7")
+					(reference "U8")
 					(unit 1)
 				)
 			)
@@ -10530,7 +10530,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "af47457d-935e-429f-8ff5-590bd1f7b487")
-		(property "Reference" "R507"
+		(property "Reference" "R103"
 			(at 242.8 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10594,7 +10594,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R507")
+					(reference "R103")
 					(unit 1)
 				)
 			)
@@ -10611,7 +10611,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b00ff22b-0bd8-45a9-a275-6396043b7e72")
-		(property "Reference" "R519"
+		(property "Reference" "R87"
 			(at 144.78 63.14 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10631,7 +10631,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 144.78 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -10673,7 +10673,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R519")
+					(reference "R87")
 					(unit 1)
 				)
 			)
@@ -10690,7 +10690,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c06c13c8-ac47-42a2-a6cc-e106b101b240")
-		(property "Reference" "#PWR611"
+		(property "Reference" "#PWR068"
 			(at 43.18 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -10750,7 +10750,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "#PWR611")
+					(reference "#PWR068")
 					(unit 1)
 				)
 			)
@@ -10767,7 +10767,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c496595c-a3a7-49db-9c60-989bea37bee1")
-		(property "Reference" "R539"
+		(property "Reference" "R115"
 			(at 337.82 160.93 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10787,7 +10787,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 337.82 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -10829,7 +10829,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R539")
+					(reference "R115")
 					(unit 1)
 				)
 			)
@@ -10949,7 +10949,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cd4887c9-4e24-4783-885c-3a0d00573f25")
-		(property "Reference" "R508"
+		(property "Reference" "R105"
 			(at 251.69 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11013,7 +11013,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R508")
+					(reference "R105")
 					(unit 1)
 				)
 			)
@@ -11030,7 +11030,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cf70a14e-9bfc-4059-917b-c19d67775c8c")
-		(property "Reference" "#PWR620"
+		(property "Reference" "#PWR086"
 			(at 393.7 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -11090,7 +11090,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "#PWR620")
+					(reference "#PWR086")
 					(unit 1)
 				)
 			)
@@ -11107,7 +11107,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cfbd9cb1-06b2-4e86-8442-9177dc09c98f")
-		(property "Reference" "R531"
+		(property "Reference" "R92"
 			(at 144.78 149.5 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11127,7 +11127,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 144.78 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -11169,7 +11169,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R531")
+					(reference "R92")
 					(unit 1)
 				)
 			)
@@ -11186,7 +11186,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d321145a-e59c-47ae-bb83-fdf1bf6ae62d")
-		(property "Reference" "#PWR606"
+		(property "Reference" "#PWR077"
 			(at 236.22 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -11246,7 +11246,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "#PWR606")
+					(reference "#PWR077")
 					(unit 1)
 				)
 			)
@@ -11263,7 +11263,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d4f9a501-ef86-47e6-b892-b60757f62999")
-		(property "Reference" "R530"
+		(property "Reference" "R113"
 			(at 337.82 108.86 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11283,7 +11283,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 337.82 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -11325,7 +11325,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R530")
+					(reference "R113")
 					(unit 1)
 				)
 			)
@@ -11342,7 +11342,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d5f61e7b-9ce5-4e6a-bb09-9a35872830bc")
-		(property "Reference" "#PWR619"
+		(property "Reference" "#PWR080"
 			(at 264.16 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -11402,7 +11402,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "#PWR619")
+					(reference "#PWR080")
 					(unit 1)
 				)
 			)
@@ -11419,7 +11419,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d7dccead-f0f4-4a1b-b7e0-e48a6fc43f82")
-		(property "Reference" "U8"
+		(property "Reference" "U7"
 			(at 88.9 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11525,7 +11525,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "U8")
+					(reference "U7")
 					(unit 1)
 				)
 			)
@@ -11665,7 +11665,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dc3bf639-1061-4565-a2e0-4e388f82b003")
-		(property "Reference" "#PWR604"
+		(property "Reference" "#PWR069"
 			(at 71.12 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -11725,7 +11725,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "#PWR604")
+					(reference "#PWR069")
 					(unit 1)
 				)
 			)
@@ -11742,7 +11742,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e0ffdd78-b08d-4415-aebe-fb9cad5d676a")
-		(property "Reference" "R544"
+		(property "Reference" "R120"
 			(at 337.82 218.08 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11762,7 +11762,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 337.82 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -11804,7 +11804,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R544")
+					(reference "R120")
 					(unit 1)
 				)
 			)
@@ -11821,7 +11821,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e14cffa2-6345-44b1-bce3-c04dc1afcf83")
-		(property "Reference" "R511"
+		(property "Reference" "R82"
 			(at 49.76 203.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11885,7 +11885,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R511")
+					(reference "R82")
 					(unit 1)
 				)
 			)
@@ -11902,7 +11902,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e20c0c03-d7db-465d-af83-b4c86c942bd4")
-		(property "Reference" "R543"
+		(property "Reference" "R119"
 			(at 337.82 206.65 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11922,7 +11922,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 337.82 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -11964,7 +11964,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R543")
+					(reference "R119")
 					(unit 1)
 				)
 			)
@@ -11981,7 +11981,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e27338b1-a267-43b9-b330-401af0b5cac2")
-		(property "Reference" "R536"
+		(property "Reference" "R97"
 			(at 144.78 206.65 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12001,7 +12001,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 144.78 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -12043,7 +12043,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R536")
+					(reference "R97")
 					(unit 1)
 				)
 			)
@@ -12060,7 +12060,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e71c9e51-9b86-4d91-ae24-5aee99b92d5b")
-		(property "Reference" "R540"
+		(property "Reference" "R116"
 			(at 337.82 172.36 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12080,7 +12080,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 337.82 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -12122,7 +12122,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R540")
+					(reference "R116")
 					(unit 1)
 				)
 			)
@@ -12139,7 +12139,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ed41cdf8-194d-448b-a112-5e850bb06012")
-		(property "Reference" "R505"
+		(property "Reference" "R99"
 			(at 225.02 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12203,7 +12203,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R505")
+					(reference "R99")
 					(unit 1)
 				)
 			)
@@ -12220,7 +12220,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ef73d23e-d2c5-420f-952e-c679046f605d")
-		(property "Reference" "R533"
+		(property "Reference" "R94"
 			(at 144.78 172.36 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12240,7 +12240,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 144.78 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -12282,7 +12282,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R533")
+					(reference "R94")
 					(unit 1)
 				)
 			)
@@ -12299,7 +12299,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ef84a1ae-c547-4e48-94ef-467fd0b3faef")
-		(property "Reference" "R535"
+		(property "Reference" "R96"
 			(at 144.78 195.22 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12319,7 +12319,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 144.78 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -12361,7 +12361,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R535")
+					(reference "R96")
 					(unit 1)
 				)
 			)
@@ -12378,7 +12378,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f14791e4-c03d-4866-b34d-4199cda7f5ef")
-		(property "Reference" "R518"
+		(property "Reference" "R86"
 			(at 144.78 51.71 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12398,7 +12398,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 144.78 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -12440,7 +12440,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "R518")
+					(reference "R86")
 					(unit 1)
 				)
 			)
@@ -12457,7 +12457,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f42aeb35-70b9-4928-82f3-07d929fa96b7")
-		(property "Reference" "DS3"
+		(property "Reference" "DS2"
 			(at 187.96 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12543,7 +12543,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "DS3")
+					(reference "DS2")
 					(unit 1)
 				)
 			)
@@ -12560,7 +12560,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f523b6e7-8e89-453f-ade8-bec4c18e82f0")
-		(property "Reference" "#PWR601"
+		(property "Reference" "#PWR067"
 			(at 43.18 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -12620,7 +12620,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "#PWR601")
+					(reference "#PWR067")
 					(unit 1)
 				)
 			)
@@ -12637,7 +12637,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f72c47ac-2516-4bf5-a07d-7384a5cf4985")
-		(property "Reference" "#PWR614"
+		(property "Reference" "#PWR070"
 			(at 71.12 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -12697,7 +12697,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "#PWR614")
+					(reference "#PWR070")
 					(unit 1)
 				)
 			)
@@ -12714,7 +12714,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fddebb9d-f2f9-46c6-b0f4-7c6451ab1042")
-		(property "Reference" "#PWR613"
+		(property "Reference" "#PWR074"
 			(at 114.3 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -12774,7 +12774,7 @@
 		(instances
 			(project "Digital_Logic_Trainer_33510"
 				(path "/cd460b34-8bc9-4a00-9fdb-d1f484291c5c/e7b34926-6ae9-4201-8b3b-389aee827bee"
-					(reference "#PWR613")
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
